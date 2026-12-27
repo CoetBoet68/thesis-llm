@@ -1,0 +1,4 @@
+# Only application Python sources and the requirements list belong in the image.
+**
+!requirements.txt
+!app/**/*.py
