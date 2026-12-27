@@ -27,3 +27,5 @@ docker run --rm --network none thesis-llm:check python -B -c 'from app.main impo
 ```
 
 The last command checks imports only. Verify generation, streamed delivery and startup with the target GGUF on the deployment hardware before release.
+
+For production amd64 images, llama.cpp is built with native CPU detection disabled and AVX2, FMA, F16C and BMI2 enabled. The Docker build checks the reported instruction set before publication. Verify a non-list request on the actual deployment computer after every rebuild. An import or list-only test does not exercise Qwen generation.
