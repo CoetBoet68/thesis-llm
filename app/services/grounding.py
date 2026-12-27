@@ -44,6 +44,14 @@ def asks_for_list(prompt: str) -> bool:
     text = " ".join(prompt.casefold().replace("’", "'").split())
     if not text or _TRANSFORM.search(text):
         return False
+    # A follow-up field constraint must not turn a single prose answer
+    # into a page. Distinguish it from a sentence requested for each row.
+    if re.search(r"\b(?:one|a single|a short|a brief|1) (?:short |brief )?(?:sentence|paragraph)\b"
+                 r"(?! (?:for each|per|each|for every)\b)", text):
+        return False
+    # A byline is a requested field when listing a row for each result.
+    if re.search(r"\b(?:line|row|bullet) (?:per|for each|for every)\b", text) and not _ANALYSIS.search(text):
+        return True
     # The final instruction may specify a table of fields after describing
     # the user's motivation, e.g. a comparison they will perform themselves.
     for sentence in reversed(re.split(r"[.?!;]+\s*", text)):

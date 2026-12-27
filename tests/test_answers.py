@@ -42,6 +42,21 @@ def chunks(*parts):
 
 
 class TestLists(unittest.TestCase):
+    def test_byline_and_single_author_question(self):
+        for prompt in ("List a line for every PR showing who opened it.",
+                       "Give a row for each pull request and who authored it."):
+            self.assertIn("pilot-6", grounded_answer(prompt, api(GITHUB, PULLS)))
+        self.assertIsNone(grounded_answer("Who opened this PR?", api(GITHUB, PULLS)))
+
+    def test_narrative_does_not_turn_into_a_list_when_fields_are_requested(self):
+        for prompt in ("In one sentence, summarise the issue. Keep the issue key and status.",
+                       "Give a single paragraph about these tasks. Preserve titles and keys.",
+                       "Summarize in 1 short sentence. Include the date and time."):
+            self.assertIsNone(grounded_answer(prompt, api(JIRA, JIRA_ROWS)))
+        for prompt in ("List one sentence per ticket with key and title.",
+                       "List one ticket per line. Include key and title."):
+            self.assertIn("FOX-52", grounded_answer(prompt, api(JIRA, JIRA_ROWS)))
+
     def test_jira_page_does_not_invent_status_link_or_count(self):
         message = grounded_answer("I thought FOX-99 was included. List the key, summary and status.", api(JIRA, JIRA_ROWS))
         self.assertIn("Returned 1 Jira issue.", message)
