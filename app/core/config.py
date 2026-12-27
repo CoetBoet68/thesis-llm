@@ -23,6 +23,7 @@ class Settings:
     llm_max_tokens: int
     llm_temperature: float
     llm_dialogue_adapter: str = ""
+    llm_notes_adapter: str = ""
 
     @classmethod
     def from_env(cls) -> "Settings":
@@ -40,6 +41,7 @@ class Settings:
             llm_context_length=int(os.getenv("LLM_CONTEXT_LENGTH", "2048")),
             llm_max_tokens=int(os.getenv("LLM_MAX_TOKENS", "256")),
             llm_dialogue_adapter=os.getenv("LLM_DIALOGUE_ADAPTER", "").strip(),
+            llm_notes_adapter=os.getenv("LLM_NOTES_ADAPTER", "").strip(),
             llm_temperature=float(os.getenv("LLM_TEMPERATURE", "0.3")),
         )
 
