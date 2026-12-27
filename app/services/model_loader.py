@@ -274,6 +274,11 @@ def _meeting_reply(item: SummarizationInput) -> tuple[str, str] | None:
 
 def stream_with_source(req: SummarizationRequest) -> tuple[Iterator[str], str]:
     item = req.input
+    if item.api.endpoint == "workspace_assist":
+        from app.services.assistant import compose
+        with _GENERATION_LOCK:
+            answer = compose(_get_llm(), item, STOP)
+        return iter((answer,)), "qwen-workspace-v1"
     if not (item.errors.api or item.errors.bert or item.errors.mapper):
         if excerpt := _meeting_reply(item):
             return iter((excerpt[0],)), excerpt[1]
