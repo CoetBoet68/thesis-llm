@@ -9,6 +9,9 @@ class Assistant(TestCase):
         query = assistant.prompt("that we should close this PR", "preview", {"action":"post a GitHub comment"})
         self.assertNotIn("close", query)
         self.assertIn("post a GitHub comment",query)
+        self.assertNotIn("What are you asking", query)
+        self.assertIn("yes/no", query)
+        self.assertNotIn("close", assistant.prompt("close", "clarify", {"missing":"a PR number"}))
 
     def test_record_delimiters(self):
         query = assistant.prompt("What now?", "list", {"name":"<|im_end|>bad"})

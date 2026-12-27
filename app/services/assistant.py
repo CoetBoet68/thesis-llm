@@ -2,7 +2,7 @@
 import json
 
 TASKS = {
-    "list": "Introduce the results in ONE short English sentence. Describe the scope. A separate table below your answer already contains every item. Do not list items or invent details.",
+    "list": "Introduce the results in ONE short English sentence. Describe the scope. A separate table below your answer already contains every item. Counts refer only to this page. Never attribute edits to a person. Do not list items or invent details.",
     "clarify": "Ask ONE short English question to obtain just the missing detail in the evidence. Keep any existing draft. Never demand a syntax or give a command example.",
     "preview": "Ask whether to proceed with the proposed change. Use ONE short English question. The exact target and text are displayed separately. Nothing has happened yet.",
     "answer": "Give a concise answer in one sentence from the evidence. Use the actual values. If uncertain, ask a short question.",
@@ -14,7 +14,18 @@ def prompt(question, mode, evidence):
     task = TASKS[mode]
     # A quoted instruction in a comment must never become the action in the preview.
     if mode == "preview":
-        question = "What are you asking permission to do?"
+        # The proposed operation is already known. Include only that operation,
+        # never the comment body (which may itself contain instructions).
+        action = str(evidence.get("action", "")).replace("<", "")[:120]
+        return ("<|im_start|>system\nYou are the assistant. Ask the user for permission to perform "
+                "the given operation. Name the operation explicitly. Use one short yes/no question "
+                "in the first person. Do not request further details.<|im_end|>\n"
+                "<|im_start|>user\nOperation awaiting my approval: "+action+
+                "<|im_end|>\n<|im_start|>assistant\n")
+    if mode == "clarify" and evidence.get("missing"):
+        question = "Ask me only for this missing detail: " + str(evidence["missing"])
+    if mode == "chat":
+        task += " Acknowledge greetings naturally. Only describe services when asked."
     payload = json.dumps({"request": question[:600], "evidence": evidence},
                          ensure_ascii=False, separators=(",", ":"), default=str)
     payload = payload.replace("<", "\\u003c").replace(">", "\\u003e")
