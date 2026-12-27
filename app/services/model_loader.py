@@ -20,6 +20,7 @@ from app.data_models import (
 )
 from app.services import conversation, dialogue
 from app.services.grounding import SOURCE_ID, grounded_answer
+from app.services.pages import page_answer
 from app.services.prompt import STOP, build_prompt
 
 if TYPE_CHECKING:
@@ -218,6 +219,11 @@ def _dialogue_reply(req: SummarizationRequest) -> tuple[str, str] | None:
 
 
 def stream_with_source(req: SummarizationRequest) -> tuple[Iterator[str], str]:
+    item = req.input
+    if not (item.errors.api or item.errors.bert or item.errors.mapper):
+        answer = page_answer(item.prompt, item.api.model_dump())
+        if answer:
+            return iter((answer,)), "page-v1"
     # Only emit dialogue after its entire output passes validation.
     if reply := _dialogue_reply(req):
         text, source = reply
