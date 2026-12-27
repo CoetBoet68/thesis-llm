@@ -14,6 +14,16 @@ The renderer keeps supplied links when they are well-formed HTTPS URLs, preserve
 
 An unrecognised count filter, repeated identifier or missing status for a filtered count requires clarification. This path does not estimate account-wide totals, infer an assignee or follow pagination. Ordinary lists retain their row formatting and source identifier.
 
+## Extractive meeting summaries
+
+The optional `LLM_NOTES_ADAPTER` selects short passages from the supplied private notes. It applies only to `local_notes`. The bridge supplies the current note text under `api.response.notes`. The server splits it into statements in order and processes at most eight windows of twelve statements. No pasted note text is written to the model cache.
+
+The decoder proposes line numbers. [Selection checks](app/services/minutes.py) reject repeated, unsorted or unavailable numbers. [Additional rules](app/services/notes_guard.py) retain explicit commitments, venues and signs of disagreement. The app returns quoted source passages only after every window has passed validation. A disagreement message asks the reader to check ownership. A selection can still miss a qualifier, include background, or overlook contradictory statements in another window. Keep the original notes available for verification.
+
+Both routes identify completed selections as `qwen-notes-v1:<sha256>`. For incomplete or oversized input, `notes-unavailable-v1` asks the caller to check or shorten the notes. These requests never call external providers. The app continues to use the ordinary model on notes when this setting is absent.
+
+Stage a reviewed, distinct GGUF at `$MODEL_CACHE_DIR/adapters/<sha256>.gguf` before setting this variable to its lowercase SHA-256 digest. The server verifies both files and loads a separate decoder for notes. Confirm the notes digest in the startup log and compare the two HTTP modes with a fictional assignment, a question and a conflict. Remove this variable and restart to disable only the notes adapter.
+
 ## Single-record dialogue
 
 The optional KAN-41 adapter answers brief questions about a single Jira issue, GitHub pull request or Calendar event. For example, “Who opened this PR?” can lead with the author. A general summary can lead with the title. [Routing and verification](app/services/conversation.py) use the supplied read result. The adapter does not look up a record, resolve pronouns across turns or perform writes.
