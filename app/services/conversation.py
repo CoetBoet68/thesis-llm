@@ -8,6 +8,7 @@ from app.services.dialogue import sentences
 from app.services.grounding import CALENDAR, GITHUB, JIRA, LISTS, _event_start, _link, _literal
 
 SOURCE = "qwen-dialogue-v1"
+CANONICAL = "qwen-dialogue-canonical-v1"
 FALLBACK = "records-fallback-v1"
 _COLLECTION = re.compile(
     r"\b(list|all(?![ -]day)|each|every|per (?:item|record)|rows?|bullets?|table|"
@@ -27,8 +28,8 @@ _SUMMARY = re.compile(
     r"fill me in|bring me up to speed|read (?:it|this|that)|remind me|catch me up|how's|"
     r"finished|progress|stand|doing|ready|recall|snapshot|sum (?:it|this|that) up)\b"
 )
-_AUTHOR = re.compile(r"\b(who|whose|author|opened|submitted)\b")
-_START = re.compile(r"\b(when|where|day|date|time|start|place|venue|location|scheduled)\b")
+_AUTHOR = re.compile(r"\b(who|whose|author|opened|submitted|open|closed)\b")
+_START = re.compile(r"\b(when|where|day|date|time|start|place|venue|location|scheduled|room)\b")
 _TICKET = re.compile(r"\b[a-z][a-z0-9_]*-\d+\b", re.I)
 
 
@@ -93,7 +94,18 @@ def include_link(row: dict, answer: str) -> str:
 
 
 def verify(row: dict, answer: str, sha: str) -> tuple[str, str]:
-    allowed = sentences(row["record"])
-    if answer not in allowed:
-        return include_link(row, allowed[0]), FALLBACK
-    return include_link(row, answer), f"{SOURCE}:{sha}"
+    record = row["record"]
+    allowed = sentences(record)
+    if answer in allowed:
+        return include_link(row, answer), f"{SOURCE}:{sha}"
+    # Some GitHub answers prefix the supplied login with @ or capitalise
+    # its initial. Check the entire sentence against those two variants.
+    # Restore the original spelling, even if the same word occurs in the title.
+    if record["kind"] == "github" and re.fullmatch(r"[a-zA-Z0-9-]+", record["author"]):
+        author = record["author"]
+        for variant in ("@" + author, author[0].upper() + author[1:]):
+            alternatives = sentences({**record, "author": variant})
+            if answer in alternatives:
+                original = allowed[alternatives.index(answer)]
+                return include_link(row, original), f"{CANONICAL}:{sha}"
+    return include_link(row, allowed[0]), FALLBACK

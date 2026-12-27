@@ -87,6 +87,25 @@ class Dialogue(unittest.TestCase):
         self.response(text)
         self.assertEqual(model_loader.summarize(req), text)
 
+    def test_room_and_state_questions(self):
+        for prompt, endpoint, data in (("Which room is this meeting in?", CALENDAR, EVENT),
+                                        ("Is this pull request open or closed?", GITHUB, PR)):
+            self.assertIsNotNone(conversation.candidate(prompt, request(prompt, endpoint, data).input.api.model_dump()))
+
+    def test_canonical_author_only(self):
+        req = request("Is this PR open?", GITHUB, [dict(PR[0], title="Visit @reviewer")])
+        for author in ("@reviewer", "Reviewer"):
+            self.response(f"“Visit @reviewer” by {author} is open.")
+            answer, source = model_loader.summarize_with_source(req)
+            self.assertEqual(answer, "“Visit @reviewer” by reviewer is open. "
+                             "[Pull request](https://github.com/acme/demo/pull/42)")
+            self.assertEqual(source, conversation.CANONICAL + ":" + SHA)
+        for author in ("@Reviewer", "revIewer", "reviewr", "reviewer2", "@@reviewer"):
+            self.response(f"“Visit @reviewer” by {author} is open.")
+            self.assertEqual(model_loader.summarize_with_source(req)[1], conversation.FALLBACK)
+        self.response("“Visit reviewer” by @reviewer is open.")
+        self.assertEqual(model_loader.summarize_with_source(req)[1], conversation.FALLBACK)
+
     def test_unverified_answer_never_streams(self):
         req = request("What's the status of the issue?")
         good = "BRI-321 “Clean the dashboard” is marked Ready."

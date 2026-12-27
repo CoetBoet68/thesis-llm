@@ -14,7 +14,17 @@ The optional KAN-41 adapter answers brief questions about a single Jira issue, G
 
 The service sends the question and a small set of fields to a separate Qwen decoder. It generates one sentence greedily. The service accepts a complete answer only if it matches one of [two sentence forms](app/services/dialogue.py) with the exact projected fields. It then attaches the supplied GitHub or Calendar link when safe. An unverified answer is discarded before streaming. Conflicting issue identifiers and incomplete records produce a clarification or a limitation. An oversized input or failed sentence check uses a record-backed response.
 
-Both routes identify the actual path. Read `model_id` on the JSON route and `X-Answer-Source` on the stream. A validated generation uses `qwen-dialogue-v1:<digest>`. A deterministic replacement uses `records-fallback-v1`. Existing lists report `records-v1`. General questions identify the base model. The adapter and list paths deliver their response in one chunk.
+Both routes identify the actual path. Read `model_id` on the JSON route and `X-Answer-Source` on the stream.
+
+| Source | Meaning |
+| --- | --- |
+| `qwen-dialogue-v1:<digest>` | The generated sentence matched verbatim. |
+| `qwen-dialogue-canonical-v1:<digest>` | The only difference was an added @ or a capitalised first letter on the GitHub login. The service restored the exact supplied login. |
+| `records-fallback-v1` | A deterministic replacement or clarification was returned. |
+| `records-v1` | The existing list or error path handled the request. |
+| Base model identifier | A general answer was generated. |
+
+The adapter and list paths deliver their response in one chunk. Always count verbatim answers, corrected logins and replacements separately.
 
 ### Activation and rollback
 
