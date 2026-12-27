@@ -8,6 +8,31 @@ On successful reads from `/jira/issues:search`, `/github/pulls:list` and `/gcal/
 
 The renderer keeps supplied links when they are well-formed HTTPS URLs, preserves local starts and UTC offsets, treats date-only events as all day and never constructs a Jira URL. Empty results, malformed pages and reported errors receive distinct messages. This path does not query any provider, infer missing fields, filter records or confirm that upstream routing was correct.
 
+## Single-record dialogue
+
+The optional KAN-41 adapter answers brief questions about a single Jira issue, GitHub pull request or Calendar event. For example, “Who opened this PR?” can lead with the author. A general summary can lead with the title. [Routing and verification](app/services/conversation.py) use the supplied read result. The adapter does not look up a record, resolve pronouns across turns or perform writes.
+
+The service sends the question and a small set of fields to a separate Qwen decoder. It generates one sentence greedily. The service checks the complete answer against [two training formats](app/services/dialogue.py) and [equivalent wording](app/services/conversation.py) for GitHub status and calendar venues. All forms require the exact fields in their proper positions. It then attaches the supplied GitHub or Calendar link when safe. An unverified answer is discarded before streaming. Conflicting issue identifiers and incomplete records produce a clarification or a limitation. An oversized input or failed sentence check uses a record-backed response.
+
+Both routes identify the actual path. Read `model_id` on the JSON route and `X-Answer-Source` on the stream.
+
+| Source | Meaning |
+| --- | --- |
+| `qwen-dialogue-v1:<digest>` | The generated sentence matched verbatim. |
+| `qwen-dialogue-canonical-v1:<digest>` | The only difference was an added @ or a capitalised first letter on the GitHub login. The service restored the exact supplied login. |
+| `records-fallback-v1` | A deterministic replacement or clarification was returned. |
+| `records-v1` | The existing list or error path handled the request. |
+| Base model identifier | A general answer was generated. |
+
+The adapter and list paths deliver their response in one chunk. Always count verbatim answers, corrected logins and replacements separately.
+
+### Activation and rollback
+
+1. Use the pinned Qwen2.5-1.5B-Instruct Q4_0 base. Place the approved GGUF adapter on the private model volume at `$MODEL_CACHE_DIR/adapters/<digest>.gguf`, using its full lowercase SHA-256 digest.
+2. Set `LLM_DIALOGUE_ADAPTER` to that digest and restart the service. An absent configuration leaves the base and list paths enabled. With an explicit digest, an absent file or an unexpected adapter or base hash fails startup.
+3. Check both authenticated routes on a one-record summary, an explicit list, a missing-field case and an unrelated question. Verify the source identifiers. Generated answers and replacement answers count separately in evaluation.
+4. To roll back, remove the variable and restart. Keep the last known working image digest available. The image contains no adapter weights.
+
 ## Open-ended questions
 
 General summaries, meeting notes, record details and other requests still use the configured Qwen model. [prompt.py](app/services/prompt.py) builds ChatML with the question and records in a JSON value, escaping pasted role delimiters. Generation honours the configured temperature and token cap. Both routes use the same llama.cpp stream settings and suppress control markers. The model warms up on a summary request.

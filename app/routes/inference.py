@@ -25,7 +25,7 @@ from app.data_models import (
     SummarizationResponse,
     ResourceUsage,
 )
-from app.services.model_loader import summarize_with_source, summarize_stream, get_model_id
+from app.services.model_loader import summarize_with_source, stream_with_source, get_model_id
 
 router = APIRouter(
     prefix="/infer",
@@ -129,8 +129,12 @@ async def infer_stream_endpoint(payload: SummarizationRequest):
     Streaming endpoint: returns plain text as it is generated.
     """
 
+    chunks, source = await run_in_threadpool(stream_with_source, payload)
+
     def iter_text() -> Iterator[bytes]:
-        for chunk in summarize_stream(payload):
+        for chunk in chunks:
             yield chunk.encode("utf-8")
 
-    return StreamingResponse(iter_text(), media_type="text/plain; charset=utf-8")
+    return StreamingResponse(
+        iter_text(), media_type="text/plain; charset=utf-8", headers={"X-Answer-Source": source}
+    )
