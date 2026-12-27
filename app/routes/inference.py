@@ -6,6 +6,7 @@ from typing import Iterator, Optional
 
 import psutil
 from fastapi import APIRouter, Depends
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import StreamingResponse
 
 try:
@@ -24,7 +25,7 @@ from app.data_models import (
     SummarizationResponse,
     ResourceUsage,
 )
-from app.services.model_loader import summarize, summarize_stream, get_model_id
+from app.services.model_loader import summarize_with_source, summarize_stream, get_model_id
 
 router = APIRouter(
     prefix="/infer",
@@ -102,7 +103,7 @@ async def infer_endpoint(payload: SummarizationRequest) -> SummarizationResponse
 
     try:
         try:
-            text = summarize(payload)
+            text, model_id = await run_in_threadpool(summarize_with_source, payload)
             error = None
         except Exception as exc:
             text = None

@@ -2,12 +2,12 @@ from __future__ import annotations
 
 import logging
 import os
+import threading
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Iterator, Optional
+from typing import TYPE_CHECKING, Iterator, Optional
 
 from huggingface_hub import hf_hub_download
-from llama_cpp import Llama
 
 from app.core.config import settings
 from app.data_models import (
@@ -16,11 +16,16 @@ from app.data_models import (
     ErrorInfo,
     ApiInfo,
 )
-from app.services.prompt import build_prompt
+from app.services.grounding import SOURCE_ID, grounded_answer
+from app.services.prompt import STOP, build_prompt
+
+if TYPE_CHECKING:
+    from llama_cpp import Llama
 
 logger = logging.getLogger("llm.model")
 
 _LLM: Optional[Llama] = None
+_GENERATION_LOCK = threading.Lock()
 
 
 def get_model_id() -> str:
@@ -77,6 +82,8 @@ def load_model() -> None:
         logger.info("[Model] Already loaded, skipping.")
         return
 
+    from llama_cpp import Llama
+
     model_path = _ensure_model_file()
 
     logger.info(
@@ -85,10 +92,13 @@ def load_model() -> None:
         settings.llm_context_length,
     )
 
+    # Leave CPU time for the mapper and other workloads on the shared node.
+    threads = min(4, os.cpu_count() or 1)
     _LLM = Llama(
         model_path=model_path,
         n_ctx=settings.llm_context_length,
-        n_threads=os.cpu_count() or 4,
+        n_threads=threads,
+        n_threads_batch=threads,
         logits_all=False,
         vocab_only=False,
         use_mmap=True,
@@ -105,43 +115,70 @@ def _get_llm() -> Llama:
     return _LLM
 
 
-def summarize(req: SummarizationRequest) -> str:
-    llm = _get_llm()
+def _grounded(req: SummarizationRequest) -> str | None:
+    item = req.input
+    if item.errors.api or item.errors.bert or item.errors.mapper:
+        return "The request did not complete successfully. I could not verify the results."
+    return grounded_answer(item.prompt, item.api.model_dump())
+
+
+def _visible_text(parts: Iterator[str]) -> Iterator[str]:
+    """Keep control tokens out of replies even when the last delimiter is cut short."""
+    pending = ""
+    for part in parts:
+        text = pending + part
+        positions = [text.index(marker) for marker in STOP if marker in text]
+        if positions:
+            if min(positions):
+                yield text[:min(positions)]
+            return
+        pending = ""
+        boundary = text.rfind("<")
+        if boundary >= 0 and any(marker.startswith(text[boundary:]) for marker in STOP):
+            pending = text[boundary:]
+            text = text[:boundary]
+        if text:
+            yield text
+
+
+def _generate(req: SummarizationRequest) -> Iterator[str]:
     prompt = build_prompt(req)
+    # llama.cpp owns mutable decoder state. Never interleave two generations.
+    with _GENERATION_LOCK:
+        llm = _get_llm()
+        stream = llm(
+            prompt,
+            max_tokens=settings.llm_max_tokens,
+            temperature=settings.llm_temperature,
+            stop=list(STOP),
+            echo=False,
+            stream=True,
+        )
+        yield from _visible_text(chunk["choices"][0].get("text", "") for chunk in stream)
 
-    result = llm(
-        prompt,
-        max_tokens=settings.llm_max_tokens,
-        temperature=settings.llm_temperature,
-        stop=["<|user|>", "<|system|>"],
-    )
 
-    text = result["choices"][0]["text"]
-    return text.strip()
+def summarize_with_source(req: SummarizationRequest) -> tuple[str, str]:
+    answer = _grounded(req)
+    if answer is not None:
+        return answer, SOURCE_ID
+    return "".join(_generate(req)).strip(), get_model_id()
+
+
+def summarize(req: SummarizationRequest) -> str:
+    return summarize_with_source(req)[0]
 
 
 def summarize_stream(req: SummarizationRequest) -> Iterator[str]:
-    """
-    Stream tokens as they are generated.
-    """
-    llm = _get_llm()
-    prompt = build_prompt(req)
-
-    for chunk in llm(
-        prompt,
-        max_tokens=settings.llm_max_tokens,
-        temperature=settings.llm_temperature,
-        stop=["<|user|>", "<|system|>"],
-        stream=True,
-    ):
-        part = chunk["choices"][0].get("text", "")
-        if part:
-            yield part
+    answer = _grounded(req)
+    if answer is not None:
+        yield answer
+    else:
+        yield from _generate(req)
 
 
 def run_warmup() -> None:
     dummy_input = SummarizationInput(
-        prompt="What work is open in thesis-bert",
+        prompt="Summarise the change in this pull request.",
         ref_date=datetime(2025, 12, 8, 15, 30, 57, 55943, tzinfo=timezone.utc),
         intent="github_context",
         errors=ErrorInfo(bert=None, mapper=None, api=None),

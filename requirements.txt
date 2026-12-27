@@ -2,7 +2,7 @@ fastapi
 uvicorn[standard]
 pydantic>=2
 python-dotenv
-llama-cpp-python
+llama-cpp-python==0.3.16
 huggingface_hub
 psutil
 pynvml
