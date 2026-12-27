@@ -93,9 +93,26 @@ def include_link(row: dict, answer: str) -> str:
     return answer
 
 
+def surface_forms(record: dict) -> tuple[str, ...]:
+    """Include audited alternatives without accepting a change to any value."""
+    original = sentences(record)
+    title = f"“{record['title']}”"
+    status = record["status"]
+    if record["kind"] == "github":
+        return (*original, f"The status of {title} by {record['author']} is {status}.")
+    if record["kind"] == "calendar" and record.get("place"):
+        start, place = record["start"], record["place"]
+        return (
+            *original,
+            f"The calendar shows {start} for {title} ({status}) at {place}.",
+            f"The calendar shows {start} for {title} ({status}, {place}).",
+        )
+    return original
+
+
 def verify(row: dict, answer: str, sha: str) -> tuple[str, str]:
     record = row["record"]
-    allowed = sentences(record)
+    allowed = surface_forms(record)
     if answer in allowed:
         return include_link(row, answer), f"{SOURCE}:{sha}"
     # Some GitHub answers prefix the supplied login with @ or capitalise
@@ -104,7 +121,7 @@ def verify(row: dict, answer: str, sha: str) -> tuple[str, str]:
     if record["kind"] == "github" and re.fullmatch(r"[a-zA-Z0-9-]+", record["author"]):
         author = record["author"]
         for variant in ("@" + author, author[0].upper() + author[1:]):
-            alternatives = sentences({**record, "author": variant})
+            alternatives = surface_forms({**record, "author": variant})
             if answer in alternatives:
                 original = allowed[alternatives.index(answer)]
                 return include_link(row, original), f"{CANONICAL}:{sha}"

@@ -106,6 +106,21 @@ class Dialogue(unittest.TestCase):
         self.response("“Visit reviewer” by @reviewer is open.")
         self.assertEqual(model_loader.summarize_with_source(req)[1], conversation.FALLBACK)
 
+    def test_equivalent_prose_still_checks_every_field(self):
+        req = request("Where is this meeting?", CALENDAR, EVENT)
+        for pattern in ("(confirmed) at Blue room", "(confirmed, Blue room)"):
+            text = f"The calendar shows 2038-01-01 10:00-03:30 for “Retrospective” {pattern}."
+            self.response(text)
+            self.assertEqual(model_loader.summarize_with_source(req), (text, conversation.SOURCE + ":" + SHA))
+            for value in ("2038", "-03:30", "Retrospective", "confirmed", "Blue room"):
+                self.response(text.replace(value, value + "x"))
+                self.assertEqual(model_loader.summarize_with_source(req)[1], conversation.FALLBACK)
+        req = request("Is this PR open?", GITHUB, PR)
+        self.response("The status of “Handle empty files” by reviewer is open.")
+        self.assertEqual(model_loader.summarize_with_source(req)[1], conversation.SOURCE + ":" + SHA)
+        self.response("The status of “Handle empty files” by reviewer is closed.")
+        self.assertEqual(model_loader.summarize_with_source(req)[1], conversation.FALLBACK)
+
     def test_unverified_answer_never_streams(self):
         req = request("What's the status of the issue?")
         good = "BRI-321 “Clean the dashboard” is marked Ready."
