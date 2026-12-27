@@ -30,6 +30,9 @@ def build_prompt(req: SummarizationRequest) -> str:
         "status": item.api.status_code,
         "records": item.api.response,
     }
+    if item.api.endpoint == "local_notes":
+        # A request timestamp is not evidence of when a pasted meeting occurred.
+        del data["reference"]
     # Keep data as one JSON value, including any newlines and pasted role tokens.
     content = json.dumps(data, ensure_ascii=False, separators=(",", ":"), default=str).replace("<", "\\u003c")
     return (
