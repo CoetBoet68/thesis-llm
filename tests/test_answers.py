@@ -193,6 +193,17 @@ class TestLists(unittest.TestCase):
 
 
 class TestQwen(unittest.TestCase):
+    def test_pasted_notes_only_expose_dates_from_the_notes(self):
+        req = request("Summarise notes", "local_notes", {"notes": "Due 2034-01-21."})
+        text = build_prompt(req)
+        self.assertIn("2034-01-21", text)
+        self.assertNotIn("2034-01-03", text)
+        self.assertNotIn('"reference":', text)
+
+    def test_provider_prompt_still_receives_reference_date(self):
+        req = request("Which events overlap?", CALENDAR, EVENTS)
+        self.assertIn("2034-01-03", build_prompt(req))
+
     def test_limit_decoder_and_prompt_threads_on_shared_hosts(self):
         for cpus, expected in ((None, 1), (1, 1), (2, 2), (4, 4), (8, 4), (64, 4)):
             factory = Mock()
