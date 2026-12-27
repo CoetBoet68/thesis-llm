@@ -1,7 +1,9 @@
 from __future__ import annotations
 
+import hashlib
 import logging
 import os
+import re
 import threading
 from datetime import datetime, timezone
 from pathlib import Path
@@ -16,6 +18,7 @@ from app.data_models import (
     ErrorInfo,
     ApiInfo,
 )
+from app.services import conversation, dialogue
 from app.services.grounding import SOURCE_ID, grounded_answer
 from app.services.prompt import STOP, build_prompt
 
@@ -25,6 +28,8 @@ if TYPE_CHECKING:
 logger = logging.getLogger("llm.model")
 
 _LLM: Optional[Llama] = None
+_DIALOGUE: Optional[Llama] = None
+_BASE_SHA = "dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb"
 _GENERATION_LOCK = threading.Lock()
 
 
@@ -75,8 +80,23 @@ def _ensure_model_file() -> str:
     raise RuntimeError(f"Unsupported LLM_UPSTREAM_PROVIDER={provider!r}")
 
 
+def _verified_adapter(base_path: str) -> str | None:
+    digest = settings.llm_dialogue_adapter
+    if not digest:
+        return None
+    if not re.fullmatch(r"[a-f0-9]{64}", digest):
+        raise ValueError("Expected the SHA-256 digest of a dialogue adapter")
+    directory = Path(settings.model_cache_dir).expanduser() / "adapters"
+    adapter = directory / (digest + ".gguf")
+    for path, expected in ((adapter, digest), (Path(base_path), _BASE_SHA)):
+        with path.open("rb") as stream:
+            if hashlib.file_digest(stream, "sha256").hexdigest() != expected:
+                raise ValueError("Unexpected dialogue adapter or base model digest")
+    return str(adapter)
+
+
 def load_model() -> None:
-    global _LLM
+    global _LLM, _DIALOGUE
 
     if _LLM is not None:
         logger.info("[Model] Already loaded, skipping.")
@@ -85,6 +105,7 @@ def load_model() -> None:
     from llama_cpp import Llama
 
     model_path = _ensure_model_file()
+    adapter = _verified_adapter(model_path)
 
     logger.info(
         "[Model] Loading LLM from %s (ctx=%d)",
@@ -94,7 +115,7 @@ def load_model() -> None:
 
     # Leave CPU time for the mapper and other workloads on the shared node.
     threads = min(4, os.cpu_count() or 1)
-    _LLM = Llama(
+    options = dict(
         model_path=model_path,
         n_ctx=settings.llm_context_length,
         n_threads=threads,
@@ -103,7 +124,19 @@ def load_model() -> None:
         vocab_only=False,
         use_mmap=True,
         use_mlock=False,
+        verbose=False,
     )
+    # Keep separate decoder contexts. Changing LoRA state on a shared context
+    # would contaminate the prefix cache for ordinary summarisation.
+    base = Llama(**options)
+    if adapter:
+        try:
+            _DIALOGUE = Llama(**options, lora_path=adapter)
+        except Exception:
+            base.close()
+            raise
+        logger.info("[Model] Loaded dialogue adapter %s", settings.llm_dialogue_adapter)
+    _LLM = base
 
     logger.info("[Model] LLM loaded successfully")
 
@@ -157,11 +190,47 @@ def _generate(req: SummarizationRequest) -> Iterator[str]:
         yield from _visible_text(chunk["choices"][0].get("text", "") for chunk in stream)
 
 
-def summarize_with_source(req: SummarizationRequest) -> tuple[str, str]:
+def _dialogue_reply(req: SummarizationRequest) -> tuple[str, str] | None:
+    item = req.input
+    if not settings.llm_dialogue_adapter or item.errors.api or item.errors.bert or item.errors.mapper:
+        return None
+    row = conversation.candidate(item.prompt, item.api.model_dump())
+    if row is None:
+        return None
+    if fixed := conversation.blocked(row):
+        return fixed, conversation.FALLBACK
+    with _GENERATION_LOCK:
+        if _DIALOGUE is None:
+            load_model()
+        if _DIALOGUE is None:
+            raise RuntimeError("The dialogue adapter was not loaded")
+        result = _DIALOGUE(
+            dialogue.build_prompt(row),
+            max_tokens=dialogue.LIMIT,
+            temperature=0,
+            repeat_penalty=1.0,
+            stop=dialogue.STOP,
+            echo=False,
+            stream=False,
+        )
+    generated = result["choices"][0]["text"].strip()
+    return conversation.verify(row, generated, settings.llm_dialogue_adapter)
+
+
+def stream_with_source(req: SummarizationRequest) -> tuple[Iterator[str], str]:
+    # Only emit dialogue after its entire output passes validation.
+    if reply := _dialogue_reply(req):
+        text, source = reply
+        return iter((text,)), source
     answer = _grounded(req)
     if answer is not None:
-        return answer, SOURCE_ID
-    return "".join(_generate(req)).strip(), get_model_id()
+        return iter((answer,)), SOURCE_ID
+    return _generate(req), get_model_id()
+
+
+def summarize_with_source(req: SummarizationRequest) -> tuple[str, str]:
+    chunks, source = stream_with_source(req)
+    return "".join(chunks).strip(), source
 
 
 def summarize(req: SummarizationRequest) -> str:
@@ -169,11 +238,7 @@ def summarize(req: SummarizationRequest) -> str:
 
 
 def summarize_stream(req: SummarizationRequest) -> Iterator[str]:
-    answer = _grounded(req)
-    if answer is not None:
-        yield answer
-    else:
-        yield from _generate(req)
+    yield from stream_with_source(req)[0]
 
 
 def run_warmup() -> None:
