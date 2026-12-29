@@ -12,7 +12,10 @@ def main():
     parser.add_argument("--fit",action="store_true",help="fit LoRA instead of reusing the supplied GGUF")
     parser.add_argument("--layers",type=int,default=-1 if sys.platform=="darwin" else 0)
     parser.add_argument("--reuse-weights",type=Path,help="existing weights folder")
+    parser.add_argument("--adapter", type=Path, help="published workspace.gguf for the original comparison")
     args=parser.parse_args()
+    if args.adapter and args.fit:
+        parser.error("Choose either --adapter or --fit")
     w=args.work.resolve()
     if w==HERE or HERE/'evidence' in [w,*w.parents]:raise ValueError("Keep the supplied evidence unchanged")
     w.mkdir(parents=True,exist_ok=False)
@@ -31,7 +34,7 @@ def main():
         run('train.py')
         run('tensors.py','convert')
     else:
-        adapter=HERE/'evidence/workspace.gguf'
+        adapter=args.adapter or HERE/'evidence/workspace.gguf'
         if digest(adapter)!='4d23146d13adc24a32de963236eabc1dc390f0b2786300675a9440b72d97f7d5':
             raise ValueError('Adapter digest mismatch')
         shutil.copyfile(adapter,w/'workspace.gguf')
