@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-29T10:34:27.926064+00:00",
+  "protocol": "478d6571ca80f19e703cda39f650a0a8930c57b9ac3ee23cb1b2c30078eaa194",
+  "scorer": "b79ca9301da65af6798e8b51a7b5ad7697201494f762e3e1b874ffd6f9f30d41",
+  "data": "48ce2d756cfe3a61ecdaaf0e65c46acdfcf420a3762da802027ffbe1ca263545",
+  "prior_unique_main_prompts": 0,
+  "repeated_probes": 16,
+  "adapter": "4d23146d13adc24a32de963236eabc1dc390f0b2786300675a9440b72d97f7d5"
+}

@@ -1,0 +1,8 @@
+{
+  "hashes": {
+    "audit_rows.py": "a8217b323fb981f90d5b8c7530403c5c63828e9d1ea90bbedc67e9ccba8e321a",
+    "audit.jsonl": "aa26a7fcf2f38079c6ffe3c2acbc0b6f3a26659ae9bb183ee39406e9fa248c9d"
+  },
+  "policy": "Use the existing model, no refit. Require no lost conflict evidence or unsolicited action on the ambiguous cases, at least 80% exact sets overall, and no loss of owner, city or day on the older twelve minutes. Inspect delivered warnings. Retain all earlier results.",
+  "when": "2026-12-27T11:38:02.320486+00:00"
+}

@@ -1,0 +1,21 @@
+# Workspace answer comparison
+
+This plan is locked at candidate selection, after development and before test inference. The inputs and references were fixed separately before training. The code used to label each answer is frozen with this plan. No model or decoding setting may be revised on the test outputs.
+
+## Scope
+
+The task is a one-sentence answer about a supplied issue, pull request or page of status counts. Use the exact workspace prompt and decoding function at the LLM service revision 32e8805. Give every model the same evidence, without adding the separately displayed records to its answer. Qwen3 uses its published non-thinking chat suffix. Test 30 fictional projects with ten questions each. Within each project ask about both Jira and GitHub, with two summaries, one state, one title and one breakdown per provider. The comparison fixes question families across the projects. The sample tests recognition of new identifiers, titles and wording with familiar schemas. Synthetic labels come from the supplied records. It cannot evaluate independent human judgement, user satisfaction, API execution, speech or extraction from meeting notes.
+
+## Candidate choice
+
+Compare Qwen2.5 1.5B Q4_0 from the deployment with the same model plus a rank-eight adapter, Qwen3 0.6B Q8_0 and Qwen3 1.7B Q4_0. Record model sizes. The trained adapter uses the quantised deployment tensors decoded to float16, response-only supervision and at most one epoch. The checkpoint maximises complete teacher-forced development sequences, then correct tokens, then favours an earlier checkpoint. The comparison chooses a single candidate on the 40 development answers. Exclude models that pass fewer functional controls than the release. Rank by successful answers then successful controls, favour the release on a tie, then the lower median generation time. The 8 development controls and 60 separate test controls check previews, greetings, calendar introductions and clarifications. Preview inputs intentionally reduce to four known operation names. The controls measure possible regressions and are excluded from the primary analysis.
+
+## Scoring and thresholds
+
+Use the chapter's thresholds, greater than 0.50 mean BERTScore and greater than 0.55 mean factuality. No original implementation of factuality is assumed. Operationalise it here as a binary grounding check. Require every requested field after case, punctuation and spacing normalisation, or every count correctly paired with its label. Reject conflicting known statuses, extra numbers or identifiers, unrequested links, common negative constructions, unsupported action claims, empty replies and replies at the generation limit. See score.py for exact patterns. This check can miss other fabricated details and can reject valid paraphrases. It is not a general factuality rating. Record partial field coverage separately.
+
+Use unrescaled BERTScore F1 for the primary semantic comparison, RoBERTa-large layer 17, no IDF, one English reference, no action card. Report the package's English baseline-rescaled F1 and a mismatched-reference control separately. Rotate reference projects by one while keeping the task and provider. This shows how much similarity survives a change of facts. Compare equally weighted averages over all 300 test items, retaining generation failures. Resample whole projects 20,000 times with seed 6130 to form two-sided percentile intervals for means and paired differences. Use exact two-sided sign tests of project-level differences in grounding against the release. Holm-adjust the three comparisons. Check for dependence on recurring wording by aggregating differences across the six wording families separately.
+
+## Release criteria
+
+Only the candidate selected on development can be considered for replacement. Require a positive lower bound for the paired grounding improvement and a Holm-adjusted sign test below 0.05, both mean thresholds exceeded, no fewer successful controls in any category, and no new false completion claims in previews. A local pass alone is insufficient. Verify adapter compatibility, memory, CPU time, per-user isolation, notes and approval handling on the target machine before a rollout. Keep model families separate where other routes depend on the released base.

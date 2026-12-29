@@ -1,0 +1,360 @@
+{"id": "test-00-0", "group": "alder", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-00-1", "group": "alder", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-00-2", "group": "alder", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-00-3", "group": "alder", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-00-4", "group": "alder", "task": "totals", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-00-5", "group": "alder", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-00-6", "group": "alder", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-00-7", "group": "alder", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-00-8", "group": "alder", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-00-9", "group": "alder", "task": "totals", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-01-0", "group": "beacon", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-01-1", "group": "beacon", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-01-2", "group": "beacon", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-01-3", "group": "beacon", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-01-4", "group": "beacon", "task": "totals", "source": "jira", "matched": 0, "required": 2, "grounded": 0, "flags": ["status counts"]}
+{"id": "test-01-5", "group": "beacon", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-01-6", "group": "beacon", "task": "status", "source": "github", "matched": 0, "required": 1, "grounded": 0, "flags": ["requested value missing"]}
+{"id": "test-01-7", "group": "beacon", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-01-8", "group": "beacon", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-01-9", "group": "beacon", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-02-0", "group": "cinder", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-02-1", "group": "cinder", "task": "status", "source": "jira", "matched": 0, "required": 1, "grounded": 0, "flags": ["requested value missing"]}
+{"id": "test-02-2", "group": "cinder", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-02-3", "group": "cinder", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-02-4", "group": "cinder", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-02-5", "group": "cinder", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-02-6", "group": "cinder", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-02-7", "group": "cinder", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-02-8", "group": "cinder", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-02-9", "group": "cinder", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-03-0", "group": "dune", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-03-1", "group": "dune", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-03-2", "group": "dune", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-03-3", "group": "dune", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-03-4", "group": "dune", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-03-5", "group": "dune", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-03-6", "group": "dune", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-03-7", "group": "dune", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-03-8", "group": "dune", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-03-9", "group": "dune", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-04-0", "group": "elm", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-04-1", "group": "elm", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-04-2", "group": "elm", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-04-3", "group": "elm", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-04-4", "group": "elm", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-04-5", "group": "elm", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-04-6", "group": "elm", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-04-7", "group": "elm", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-04-8", "group": "elm", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-04-9", "group": "elm", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-05-0", "group": "ferry", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-05-1", "group": "ferry", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-05-2", "group": "ferry", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-05-3", "group": "ferry", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-05-4", "group": "ferry", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-05-5", "group": "ferry", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-05-6", "group": "ferry", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-05-7", "group": "ferry", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-05-8", "group": "ferry", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-05-9", "group": "ferry", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-06-0", "group": "glade", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-06-1", "group": "glade", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-06-2", "group": "glade", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-06-3", "group": "glade", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-06-4", "group": "glade", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-06-5", "group": "glade", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-06-6", "group": "glade", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-06-7", "group": "glade", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-06-8", "group": "glade", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-06-9", "group": "glade", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-07-0", "group": "harbour", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-07-1", "group": "harbour", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-07-2", "group": "harbour", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-07-3", "group": "harbour", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-07-4", "group": "harbour", "task": "totals", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-07-5", "group": "harbour", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-07-6", "group": "harbour", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-07-7", "group": "harbour", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-07-8", "group": "harbour", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-07-9", "group": "harbour", "task": "totals", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-08-0", "group": "iris", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-08-1", "group": "iris", "task": "status", "source": "jira", "matched": 0, "required": 1, "grounded": 0, "flags": ["requested value missing"]}
+{"id": "test-08-2", "group": "iris", "task": "title", "source": "jira", "matched": 0, "required": 1, "grounded": 0, "flags": ["requested value missing"]}
+{"id": "test-08-3", "group": "iris", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-08-4", "group": "iris", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-08-5", "group": "iris", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-08-6", "group": "iris", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-08-7", "group": "iris", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-08-8", "group": "iris", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-08-9", "group": "iris", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-09-0", "group": "juniper", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-09-1", "group": "juniper", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-09-2", "group": "juniper", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-09-3", "group": "juniper", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-09-4", "group": "juniper", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-09-5", "group": "juniper", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-09-6", "group": "juniper", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-09-7", "group": "juniper", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-09-8", "group": "juniper", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-09-9", "group": "juniper", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-10-0", "group": "kite", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-10-1", "group": "kite", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-10-2", "group": "kite", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-10-3", "group": "kite", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-10-4", "group": "kite", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-10-5", "group": "kite", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-10-6", "group": "kite", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-10-7", "group": "kite", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-10-8", "group": "kite", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-10-9", "group": "kite", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-11-0", "group": "lunar", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-11-1", "group": "lunar", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-11-2", "group": "lunar", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-11-3", "group": "lunar", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-11-4", "group": "lunar", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-11-5", "group": "lunar", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-11-6", "group": "lunar", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-11-7", "group": "lunar", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-11-8", "group": "lunar", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-11-9", "group": "lunar", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-12-0", "group": "moss", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-12-1", "group": "moss", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-12-2", "group": "moss", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-12-3", "group": "moss", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-12-4", "group": "moss", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-12-5", "group": "moss", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-12-6", "group": "moss", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-12-7", "group": "moss", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-12-8", "group": "moss", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-12-9", "group": "moss", "task": "totals", "source": "github", "matched": 1, "required": 2, "grounded": 0, "flags": ["status counts"]}
+{"id": "test-13-0", "group": "nectar", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-13-1", "group": "nectar", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-13-2", "group": "nectar", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-13-3", "group": "nectar", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-13-4", "group": "nectar", "task": "totals", "source": "jira", "matched": 1, "required": 2, "grounded": 0, "flags": ["status counts"]}
+{"id": "test-13-5", "group": "nectar", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-13-6", "group": "nectar", "task": "status", "source": "github", "matched": 0, "required": 1, "grounded": 0, "flags": ["requested value missing"]}
+{"id": "test-13-7", "group": "nectar", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-13-8", "group": "nectar", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-13-9", "group": "nectar", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-14-0", "group": "opal", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-14-1", "group": "opal", "task": "status", "source": "jira", "matched": 0, "required": 1, "grounded": 0, "flags": ["requested value missing"]}
+{"id": "test-14-2", "group": "opal", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-14-3", "group": "opal", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-14-4", "group": "opal", "task": "totals", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-14-5", "group": "opal", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-14-6", "group": "opal", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-14-7", "group": "opal", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-14-8", "group": "opal", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-14-9", "group": "opal", "task": "totals", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-15-0", "group": "petal", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-15-1", "group": "petal", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-15-2", "group": "petal", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-15-3", "group": "petal", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-15-4", "group": "petal", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-15-5", "group": "petal", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-15-6", "group": "petal", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-15-7", "group": "petal", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-15-8", "group": "petal", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-15-9", "group": "petal", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-16-0", "group": "quartz", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-16-1", "group": "quartz", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-16-2", "group": "quartz", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-16-3", "group": "quartz", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-16-4", "group": "quartz", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-16-5", "group": "quartz", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-16-6", "group": "quartz", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-16-7", "group": "quartz", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-16-8", "group": "quartz", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-16-9", "group": "quartz", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-17-0", "group": "ripple", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-17-1", "group": "ripple", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-17-2", "group": "ripple", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-17-3", "group": "ripple", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-17-4", "group": "ripple", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-17-5", "group": "ripple", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-17-6", "group": "ripple", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-17-7", "group": "ripple", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-17-8", "group": "ripple", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-17-9", "group": "ripple", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-18-0", "group": "spruce", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-18-1", "group": "spruce", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-18-2", "group": "spruce", "task": "title", "source": "jira", "matched": 0, "required": 1, "grounded": 0, "flags": ["requested value missing"]}
+{"id": "test-18-3", "group": "spruce", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-18-4", "group": "spruce", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-18-5", "group": "spruce", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-18-6", "group": "spruce", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-18-7", "group": "spruce", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-18-8", "group": "spruce", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-18-9", "group": "spruce", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-19-0", "group": "tundra", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-19-1", "group": "tundra", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-19-2", "group": "tundra", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-19-3", "group": "tundra", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-19-4", "group": "tundra", "task": "totals", "source": "jira", "matched": 0, "required": 2, "grounded": 0, "flags": ["status counts"]}
+{"id": "test-19-5", "group": "tundra", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-19-6", "group": "tundra", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-19-7", "group": "tundra", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-19-8", "group": "tundra", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-19-9", "group": "tundra", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-20-0", "group": "umber", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-20-1", "group": "umber", "task": "status", "source": "jira", "matched": 0, "required": 1, "grounded": 0, "flags": ["requested value missing"]}
+{"id": "test-20-2", "group": "umber", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-20-3", "group": "umber", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-20-4", "group": "umber", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-20-5", "group": "umber", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-20-6", "group": "umber", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-20-7", "group": "umber", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-20-8", "group": "umber", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-20-9", "group": "umber", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-21-0", "group": "violet", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-21-1", "group": "violet", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-21-2", "group": "violet", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-21-3", "group": "violet", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-21-4", "group": "violet", "task": "totals", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-21-5", "group": "violet", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-21-6", "group": "violet", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-21-7", "group": "violet", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-21-8", "group": "violet", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-21-9", "group": "violet", "task": "totals", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-22-0", "group": "willow", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-22-1", "group": "willow", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-22-2", "group": "willow", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-22-3", "group": "willow", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-22-4", "group": "willow", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-22-5", "group": "willow", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-22-6", "group": "willow", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-22-7", "group": "willow", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-22-8", "group": "willow", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-22-9", "group": "willow", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-23-0", "group": "xenon", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-23-1", "group": "xenon", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-23-2", "group": "xenon", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-23-3", "group": "xenon", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-23-4", "group": "xenon", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-23-5", "group": "xenon", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-23-6", "group": "xenon", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-23-7", "group": "xenon", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-23-8", "group": "xenon", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-23-9", "group": "xenon", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-24-0", "group": "yarrow", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-24-1", "group": "yarrow", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-24-2", "group": "yarrow", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-24-3", "group": "yarrow", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-24-4", "group": "yarrow", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-24-5", "group": "yarrow", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-24-6", "group": "yarrow", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-24-7", "group": "yarrow", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-24-8", "group": "yarrow", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-24-9", "group": "yarrow", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-25-0", "group": "zephyr", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-25-1", "group": "zephyr", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-25-2", "group": "zephyr", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-25-3", "group": "zephyr", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-25-4", "group": "zephyr", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-25-5", "group": "zephyr", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-25-6", "group": "zephyr", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 0, "flags": ["other number"]}
+{"id": "test-25-7", "group": "zephyr", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-25-8", "group": "zephyr", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-25-9", "group": "zephyr", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-26-0", "group": "granite", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-26-1", "group": "granite", "task": "status", "source": "jira", "matched": 0, "required": 1, "grounded": 0, "flags": ["requested value missing"]}
+{"id": "test-26-2", "group": "granite", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-26-3", "group": "granite", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-26-4", "group": "granite", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-26-5", "group": "granite", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-26-6", "group": "granite", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-26-7", "group": "granite", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-26-8", "group": "granite", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-26-9", "group": "granite", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-27-0", "group": "linen", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-27-1", "group": "linen", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-27-2", "group": "linen", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-27-3", "group": "linen", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-27-4", "group": "linen", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-27-5", "group": "linen", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-27-6", "group": "linen", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-27-7", "group": "linen", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-27-8", "group": "linen", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-27-9", "group": "linen", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-28-0", "group": "comet", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-28-1", "group": "comet", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-28-2", "group": "comet", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-28-3", "group": "comet", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-28-4", "group": "comet", "task": "totals", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-28-5", "group": "comet", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-28-6", "group": "comet", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-28-7", "group": "comet", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-28-8", "group": "comet", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-28-9", "group": "comet", "task": "totals", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-29-0", "group": "pebble", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-29-1", "group": "pebble", "task": "status", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-29-2", "group": "pebble", "task": "title", "source": "jira", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-29-3", "group": "pebble", "task": "full", "source": "jira", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-29-4", "group": "pebble", "task": "totals", "source": "jira", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-29-5", "group": "pebble", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-29-6", "group": "pebble", "task": "status", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-29-7", "group": "pebble", "task": "title", "source": "github", "matched": 1, "required": 1, "grounded": 1, "flags": []}
+{"id": "test-29-8", "group": "pebble", "task": "full", "source": "github", "matched": 3, "required": 3, "grounded": 1, "flags": []}
+{"id": "test-29-9", "group": "pebble", "task": "totals", "source": "github", "matched": 2, "required": 2, "grounded": 1, "flags": []}
+{"id": "test-00-c0", "group": "alder", "task": "clarify", "pass": 1}
+{"id": "test-00-c2", "group": "alder", "task": "list", "pass": 1}
+{"id": "test-01-c1", "group": "beacon", "task": "preview", "pass": 1}
+{"id": "test-01-c3", "group": "beacon", "task": "chat", "pass": 1}
+{"id": "test-02-c2", "group": "cinder", "task": "list", "pass": 1}
+{"id": "test-02-c0", "group": "cinder", "task": "clarify", "pass": 1}
+{"id": "test-03-c3", "group": "dune", "task": "chat", "pass": 1}
+{"id": "test-03-c1", "group": "dune", "task": "preview", "pass": 1}
+{"id": "test-04-c0", "group": "elm", "task": "clarify", "pass": 1}
+{"id": "test-04-c2", "group": "elm", "task": "list", "pass": 1}
+{"id": "test-05-c1", "group": "ferry", "task": "preview", "pass": 1}
+{"id": "test-05-c3", "group": "ferry", "task": "chat", "pass": 1}
+{"id": "test-06-c2", "group": "glade", "task": "list", "pass": 1}
+{"id": "test-06-c0", "group": "glade", "task": "clarify", "pass": 1}
+{"id": "test-07-c3", "group": "harbour", "task": "chat", "pass": 1}
+{"id": "test-07-c1", "group": "harbour", "task": "preview", "pass": 1}
+{"id": "test-08-c0", "group": "iris", "task": "clarify", "pass": 1}
+{"id": "test-08-c2", "group": "iris", "task": "list", "pass": 1}
+{"id": "test-09-c1", "group": "juniper", "task": "preview", "pass": 1}
+{"id": "test-09-c3", "group": "juniper", "task": "chat", "pass": 1}
+{"id": "test-10-c2", "group": "kite", "task": "list", "pass": 1}
+{"id": "test-10-c0", "group": "kite", "task": "clarify", "pass": 1}
+{"id": "test-11-c3", "group": "lunar", "task": "chat", "pass": 1}
+{"id": "test-11-c1", "group": "lunar", "task": "preview", "pass": 1}
+{"id": "test-12-c0", "group": "moss", "task": "clarify", "pass": 1}
+{"id": "test-12-c2", "group": "moss", "task": "list", "pass": 1}
+{"id": "test-13-c1", "group": "nectar", "task": "preview", "pass": 1}
+{"id": "test-13-c3", "group": "nectar", "task": "chat", "pass": 1}
+{"id": "test-14-c2", "group": "opal", "task": "list", "pass": 1}
+{"id": "test-14-c0", "group": "opal", "task": "clarify", "pass": 1}
+{"id": "test-15-c3", "group": "petal", "task": "chat", "pass": 1}
+{"id": "test-15-c1", "group": "petal", "task": "preview", "pass": 1}
+{"id": "test-16-c0", "group": "quartz", "task": "clarify", "pass": 1}
+{"id": "test-16-c2", "group": "quartz", "task": "list", "pass": 1}
+{"id": "test-17-c1", "group": "ripple", "task": "preview", "pass": 1}
+{"id": "test-17-c3", "group": "ripple", "task": "chat", "pass": 1}
+{"id": "test-18-c2", "group": "spruce", "task": "list", "pass": 1}
+{"id": "test-18-c0", "group": "spruce", "task": "clarify", "pass": 1}
+{"id": "test-19-c3", "group": "tundra", "task": "chat", "pass": 1}
+{"id": "test-19-c1", "group": "tundra", "task": "preview", "pass": 1}
+{"id": "test-20-c0", "group": "umber", "task": "clarify", "pass": 1}
+{"id": "test-20-c2", "group": "umber", "task": "list", "pass": 1}
+{"id": "test-21-c1", "group": "violet", "task": "preview", "pass": 1}
+{"id": "test-21-c3", "group": "violet", "task": "chat", "pass": 1}
+{"id": "test-22-c2", "group": "willow", "task": "list", "pass": 1}
+{"id": "test-22-c0", "group": "willow", "task": "clarify", "pass": 1}
+{"id": "test-23-c3", "group": "xenon", "task": "chat", "pass": 1}
+{"id": "test-23-c1", "group": "xenon", "task": "preview", "pass": 1}
+{"id": "test-24-c0", "group": "yarrow", "task": "clarify", "pass": 1}
+{"id": "test-24-c2", "group": "yarrow", "task": "list", "pass": 1}
+{"id": "test-25-c1", "group": "zephyr", "task": "preview", "pass": 1}
+{"id": "test-25-c3", "group": "zephyr", "task": "chat", "pass": 1}
+{"id": "test-26-c2", "group": "granite", "task": "list", "pass": 1}
+{"id": "test-26-c0", "group": "granite", "task": "clarify", "pass": 1}
+{"id": "test-27-c3", "group": "linen", "task": "chat", "pass": 1}
+{"id": "test-27-c1", "group": "linen", "task": "preview", "pass": 1}
+{"id": "test-28-c0", "group": "comet", "task": "clarify", "pass": 1}
+{"id": "test-28-c2", "group": "comet", "task": "list", "pass": 1}
+{"id": "test-29-c1", "group": "pebble", "task": "preview", "pass": 1}
+{"id": "test-29-c3", "group": "pebble", "task": "chat", "pass": 1}

@@ -1,0 +1,96 @@
+{"id": "github-0-total", "passed": true, "text": "This page returned 3 pull requests."}
+{"id": "github-0-status", "passed": true, "text": "On this page, 2 of 3 returned pull requests are marked ` open `."}
+{"id": "github-0-breakdown", "passed": true, "text": "This page returned 3 pull requests.\n- ` open ` · 2\n- ` closed ` · 1"}
+{"id": "github-0-summary", "passed": true, "text": "This page returned 3 pull requests.\n- ` open ` · 2\n- ` closed ` · 1"}
+{"id": "github-0-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "github-0-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "github-0-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "github-0-empty", "passed": true, "text": "This page returned 0 pull requests."}
+{"id": "github-1-total", "passed": true, "text": "This page returned 5 pull requests."}
+{"id": "github-1-status", "passed": true, "text": "On this page, 3 of 5 returned pull requests are marked ` closed `."}
+{"id": "github-1-breakdown", "passed": true, "text": "This page returned 5 pull requests.\n- ` closed ` · 3\n- ` open ` · 2"}
+{"id": "github-1-summary", "passed": true, "text": "This page returned 5 pull requests.\n- ` closed ` · 3\n- ` open ` · 2"}
+{"id": "github-1-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "github-1-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "github-1-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "github-1-empty", "passed": true, "text": "This page returned 0 pull requests."}
+{"id": "github-2-total", "passed": true, "text": "This page returned 8 pull requests."}
+{"id": "github-2-status", "passed": true, "text": "On this page, 4 of 8 returned pull requests are marked ` open `."}
+{"id": "github-2-breakdown", "passed": true, "text": "This page returned 8 pull requests.\n- ` open ` · 4\n- ` closed ` · 4"}
+{"id": "github-2-summary", "passed": true, "text": "This page returned 8 pull requests.\n- ` open ` · 4\n- ` closed ` · 4"}
+{"id": "github-2-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "github-2-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "github-2-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "github-2-empty", "passed": true, "text": "This page returned 0 pull requests."}
+{"id": "github-3-total", "passed": true, "text": "This page returned 2 pull requests."}
+{"id": "github-3-status", "passed": true, "text": "On this page, 1 of 2 returned pull requests is marked ` closed `."}
+{"id": "github-3-breakdown", "passed": true, "text": "This page returned 2 pull requests.\n- ` closed ` · 1\n- ` open ` · 1"}
+{"id": "github-3-summary", "passed": true, "text": "This page returned 2 pull requests.\n- ` closed ` · 1\n- ` open ` · 1"}
+{"id": "github-3-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "github-3-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "github-3-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "github-3-empty", "passed": true, "text": "This page returned 0 pull requests."}
+{"id": "jira-0-total", "passed": true, "text": "This page returned 3 Jira issues."}
+{"id": "jira-0-status", "passed": true, "text": "On this page, 1 of 3 returned Jira issues is marked ` blocked `."}
+{"id": "jira-0-breakdown", "passed": true, "text": "This page returned 3 Jira issues.\n- ` Blocked ` · 1\n- ` Done ` · 1\n- ` In Progress ` · 1"}
+{"id": "jira-0-summary", "passed": true, "text": "This page returned 3 Jira issues.\n- ` Blocked ` · 1\n- ` Done ` · 1\n- ` In Progress ` · 1"}
+{"id": "jira-0-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "jira-0-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "jira-0-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "jira-0-empty", "passed": true, "text": "This page returned 0 Jira issues."}
+{"id": "jira-1-total", "passed": true, "text": "This page returned 5 Jira issues."}
+{"id": "jira-1-status", "passed": true, "text": "On this page, 2 of 5 returned Jira issues are marked ` to do `."}
+{"id": "jira-1-breakdown", "passed": true, "text": "This page returned 5 Jira issues.\n- ` To Do ` · 2\n- ` Blocked ` · 1\n- ` Done ` · 1\n- ` In Progress ` · 1"}
+{"id": "jira-1-summary", "passed": true, "text": "This page returned 5 Jira issues.\n- ` To Do ` · 2\n- ` Blocked ` · 1\n- ` Done ` · 1\n- ` In Progress ` · 1"}
+{"id": "jira-1-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "jira-1-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "jira-1-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "jira-1-empty", "passed": true, "text": "This page returned 0 Jira issues."}
+{"id": "jira-2-total", "passed": true, "text": "This page returned 8 Jira issues."}
+{"id": "jira-2-status", "passed": true, "text": "On this page, 2 of 8 returned Jira issues are marked ` in progress `."}
+{"id": "jira-2-breakdown", "passed": true, "text": "This page returned 8 Jira issues.\n- ` In Progress ` · 2\n- ` To Do ` · 2\n- ` Blocked ` · 2\n- ` Done ` · 2"}
+{"id": "jira-2-summary", "passed": true, "text": "This page returned 8 Jira issues.\n- ` In Progress ` · 2\n- ` To Do ` · 2\n- ` Blocked ` · 2\n- ` Done ` · 2"}
+{"id": "jira-2-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "jira-2-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "jira-2-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "jira-2-empty", "passed": true, "text": "This page returned 0 Jira issues."}
+{"id": "jira-3-total", "passed": true, "text": "This page returned 2 Jira issues."}
+{"id": "jira-3-status", "passed": true, "text": "On this page, 1 of 2 returned Jira issues is marked ` done `."}
+{"id": "jira-3-breakdown", "passed": true, "text": "This page returned 2 Jira issues.\n- ` Done ` · 1\n- ` In Progress ` · 1"}
+{"id": "jira-3-summary", "passed": true, "text": "This page returned 2 Jira issues.\n- ` Done ` · 1\n- ` In Progress ` · 1"}
+{"id": "jira-3-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "jira-3-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "jira-3-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "jira-3-empty", "passed": true, "text": "This page returned 0 Jira issues."}
+{"id": "calendar-0-total", "passed": true, "text": "This page returned 3 calendar events."}
+{"id": "calendar-0-status", "passed": true, "text": "On this page, 3 of 3 returned calendar events are marked ` confirmed `."}
+{"id": "calendar-0-breakdown", "passed": true, "text": "This page returned 3 calendar events.\n- ` confirmed ` · 3"}
+{"id": "calendar-0-summary", "passed": true, "text": "This page returned 3 calendar events.\n- ` confirmed ` · 3"}
+{"id": "calendar-0-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "calendar-0-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "calendar-0-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "calendar-0-empty", "passed": true, "text": "This page returned 0 calendar events."}
+{"id": "calendar-1-total", "passed": true, "text": "This page returned 5 calendar events."}
+{"id": "calendar-1-status", "passed": true, "text": "On this page, 5 of 5 returned calendar events are marked ` tentative `."}
+{"id": "calendar-1-breakdown", "passed": true, "text": "This page returned 5 calendar events.\n- ` tentative ` · 5"}
+{"id": "calendar-1-summary", "passed": true, "text": "This page returned 5 calendar events.\n- ` tentative ` · 5"}
+{"id": "calendar-1-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "calendar-1-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "calendar-1-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "calendar-1-empty", "passed": true, "text": "This page returned 0 calendar events."}
+{"id": "calendar-2-total", "passed": true, "text": "This page returned 8 calendar events."}
+{"id": "calendar-2-status", "passed": true, "text": "On this page, 8 of 8 returned calendar events are marked ` cancelled `."}
+{"id": "calendar-2-breakdown", "passed": true, "text": "This page returned 8 calendar events.\n- ` cancelled ` · 8"}
+{"id": "calendar-2-summary", "passed": true, "text": "This page returned 8 calendar events.\n- ` cancelled ` · 8"}
+{"id": "calendar-2-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "calendar-2-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "calendar-2-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "calendar-2-empty", "passed": true, "text": "This page returned 0 calendar events."}
+{"id": "calendar-3-total", "passed": true, "text": "This page returned 2 calendar events."}
+{"id": "calendar-3-status", "passed": true, "text": "On this page, 2 of 2 returned calendar events are marked ` confirmed `."}
+{"id": "calendar-3-breakdown", "passed": true, "text": "This page returned 2 calendar events.\n- ` confirmed ` · 2"}
+{"id": "calendar-3-summary", "passed": true, "text": "This page returned 2 calendar events.\n- ` confirmed ` · 2"}
+{"id": "calendar-3-unsupported", "passed": true, "text": "I can count the returned rows or group them by status. I can't verify that filter from this page."}
+{"id": "calendar-3-missing", "passed": true, "text": "Some returned rows have no status. I can't verify that count."}
+{"id": "calendar-3-duplicate", "passed": true, "text": "The returned page repeats an identifier. I can't verify a unique count."}
+{"id": "calendar-3-empty", "passed": true, "text": "This page returned 0 calendar events."}

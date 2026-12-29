@@ -1,5 +1,7 @@
 # thesis-llm
 
+[Reproduce the thesis results](evaluation/README.md)
+
 The assistant sends a `SummarizationRequest` to `POST /infer` for JSON or `POST /infer/stream` for streamed plain text. Both routes require the existing `X-API-Key` header and use the same answer logic.
 
 ## List results

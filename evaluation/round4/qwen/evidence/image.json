@@ -1,0 +1,22 @@
+[
+  {
+    "text": "Selected passages from your notes\n- The team selected the car park.\n- Evan will notify the neighbours by Friday.",
+    "origin": "qwen-notes-v1:6ebf465c8e01d19e16216bc4d2422988b87c99760a10094bab508128aef1b8af"
+  },
+  {
+    "text": "These notes mention a possible disagreement. Check the original before acting.\n\nSelected passages from your notes\n- Evan must notify our neighbours.\n- Other notes say Ines will notify them instead.\n- This assignment is disputed.",
+    "origin": "qwen-notes-v1:6ebf465c8e01d19e16216bc4d2422988b87c99760a10094bab508128aef1b8af"
+  },
+  {
+    "text": "I couldn't identify a confirmed decision or action in these notes.",
+    "origin": "qwen-notes-v1:6ebf465c8e01d19e16216bc4d2422988b87c99760a10094bab508128aef1b8af"
+  },
+  {
+    "text": "The status of AP-117 “Repair the gate” is Blocked.",
+    "origin": "qwen-dialogue-v1:217c02c1fe115e1ccb945a1f5a6f03f77a41b1019af34d196015cc5ab7c73e5c"
+  },
+  {
+    "text": "On this page, 1 of 1 returned Jira issue is marked ` blocked `.",
+    "origin": "page-v1"
+  }
+]

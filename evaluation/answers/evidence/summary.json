@@ -1,0 +1,382 @@
+{
+  "development_choice": "released",
+  "systems": {
+    "released": {
+      "grounded": {
+        "mean": 0.87,
+        "lower": 0.8299999999999998,
+        "upper": 0.9099999999999999
+      },
+      "f1": {
+        "mean": 0.91488898396492,
+        "lower": 0.9122845039665697,
+        "upper": 0.9174882611880699
+      },
+      "rescaled": {
+        "mean": 0.4957108917084215,
+        "lower": 0.48027915376054053,
+        "upper": 0.5111118028257865
+      },
+      "mismatched": {
+        "mean": 0.8789898663759231,
+        "lower": 0.8771013472378253,
+        "upper": 0.8808817377289136
+      },
+      "n": 300,
+      "passed": 261,
+      "fields": {
+        "matched": 539,
+        "required": 590
+      },
+      "paired_similarity_gap": {
+        "mean": 0.03589911758899689,
+        "lower": 0.03405866107841332,
+        "upper": 0.037665152877569205
+      },
+      "flags": {
+        "other number": 6,
+        "requested value missing": 19,
+        "status counts": 15,
+        "negative": 7
+      },
+      "by_subgroup": {
+        "github": [
+          133,
+          150
+        ],
+        "jira": [
+          128,
+          150
+        ],
+        "full": [
+          100,
+          120
+        ],
+        "status": [
+          58,
+          60
+        ],
+        "title": [
+          58,
+          60
+        ],
+        "totals": [
+          45,
+          60
+        ]
+      },
+      "checks": {
+        "chat": 15,
+        "clarify": 15,
+        "list": 15,
+        "preview": 12
+      },
+      "timing_s": {
+        "median": 0.350833,
+        "p95": 0.6116208500000002
+      },
+      "bytes": 1066227232,
+      "peak_rss": 1270628352
+    },
+    "small": {
+      "grounded": {
+        "mean": 0.6766666666666666,
+        "lower": 0.6166666666666667,
+        "upper": 0.7333333333333333
+      },
+      "f1": {
+        "mean": 0.9034406524896622,
+        "lower": 0.9013667396456002,
+        "upper": 0.9054428644130627
+      },
+      "rescaled": {
+        "mean": 0.4278786751513467,
+        "lower": 0.41559058710437363,
+        "upper": 0.43974192990377825
+      },
+      "mismatched": {
+        "mean": 0.8739482833941777,
+        "lower": 0.8724263433764378,
+        "upper": 0.8754377308885257
+      },
+      "n": 300,
+      "passed": 203,
+      "fields": {
+        "matched": 488,
+        "required": 590
+      },
+      "paired_similarity_gap": {
+        "mean": 0.029492369095484416,
+        "lower": 0.027773010258873302,
+        "upper": 0.030996661474307383
+      },
+      "flags": {
+        "requested value missing": 76,
+        "negative": 13,
+        "other number": 30,
+        "status counts": 8,
+        "other status": 1
+      },
+      "by_subgroup": {
+        "github": [
+          102,
+          150
+        ],
+        "jira": [
+          101,
+          150
+        ],
+        "full": [
+          65,
+          120
+        ],
+        "status": [
+          43,
+          60
+        ],
+        "title": [
+          43,
+          60
+        ],
+        "totals": [
+          52,
+          60
+        ]
+      },
+      "checks": {
+        "chat": 15,
+        "clarify": 0,
+        "list": 15,
+        "preview": 0
+      },
+      "timing_s": {
+        "median": 0.1804285,
+        "p95": 0.41646785000000003
+      },
+      "bytes": 639446688,
+      "peak_rss": 1024245760,
+      "grounded_delta": {
+        "mean": -0.19333333333333333,
+        "lower": -0.25666666666666665,
+        "upper": -0.13333333333333333
+      },
+      "projects": {
+        "gain": 1,
+        "loss": 22,
+        "tied": 7,
+        "p": 5.7220458984375e-06,
+        "holm": 1.71661376953125e-05
+      },
+      "stems": {
+        "gain": 1,
+        "loss": 5,
+        "tied": 0,
+        "p": 0.21875
+      },
+      "f1_delta": {
+        "mean": -0.011448331475257874,
+        "lower": -0.013638807709018388,
+        "upper": -0.009297863433758422
+      }
+    },
+    "medium": {
+      "grounded": {
+        "mean": 0.8933333333333333,
+        "lower": 0.8399999999999999,
+        "upper": 0.9366666666666668
+      },
+      "f1": {
+        "mean": 0.9160517223676046,
+        "lower": 0.913711027254661,
+        "upper": 0.9183376649618149
+      },
+      "rescaled": {
+        "mean": 0.5026002033343627,
+        "lower": 0.48873141047678154,
+        "upper": 0.5161445834409862
+      },
+      "mismatched": {
+        "mean": 0.8800648166735967,
+        "lower": 0.877950048024456,
+        "upper": 0.8821610015928746
+      },
+      "n": 300,
+      "passed": 268,
+      "fields": {
+        "matched": 555,
+        "required": 590
+      },
+      "paired_similarity_gap": {
+        "mean": 0.03598690569400787,
+        "lower": 0.03455861737827459,
+        "upper": 0.03730329793691635
+      },
+      "flags": {
+        "status counts": 9,
+        "requested value missing": 21,
+        "negative": 9,
+        "other number": 1
+      },
+      "by_subgroup": {
+        "github": [
+          131,
+          150
+        ],
+        "jira": [
+          137,
+          150
+        ],
+        "full": [
+          105,
+          120
+        ],
+        "status": [
+          53,
+          60
+        ],
+        "title": [
+          59,
+          60
+        ],
+        "totals": [
+          51,
+          60
+        ]
+      },
+      "checks": {
+        "chat": 15,
+        "clarify": 15,
+        "list": 12,
+        "preview": 11
+      },
+      "timing_s": {
+        "median": 0.202465,
+        "p95": 0.3257508000000001
+      },
+      "bytes": 1231813024,
+      "peak_rss": 1610465280,
+      "grounded_delta": {
+        "mean": 0.023333333333333334,
+        "lower": -0.03666666666666667,
+        "upper": 0.08333333333333334
+      },
+      "projects": {
+        "gain": 13,
+        "loss": 12,
+        "tied": 5,
+        "p": 1.0,
+        "holm": 1.0
+      },
+      "stems": {
+        "gain": 3,
+        "loss": 3,
+        "tied": 0,
+        "p": 1.0
+      },
+      "f1_delta": {
+        "mean": 0.0011627384026845296,
+        "lower": -0.0011934699316819507,
+        "upper": 0.0034625298331181194
+      }
+    },
+    "adapted": {
+      "grounded": {
+        "mean": 0.9533333333333334,
+        "lower": 0.9299999999999998,
+        "upper": 0.9766666666666666
+      },
+      "f1": {
+        "mean": 0.9651807475090027,
+        "lower": 0.962931570082903,
+        "upper": 0.9672731264978647
+      },
+      "rescaled": {
+        "mean": 0.7936933359739574,
+        "lower": 0.7803667922263195,
+        "upper": 0.8060908373040598
+      },
+      "mismatched": {
+        "mean": 0.9086918065945307,
+        "lower": 0.9062407885740198,
+        "upper": 0.9111835733205083
+      },
+      "n": 300,
+      "passed": 286,
+      "fields": {
+        "matched": 575,
+        "required": 590
+      },
+      "paired_similarity_gap": {
+        "mean": 0.056488940914471944,
+        "lower": 0.054460427075624464,
+        "upper": 0.05861639153460661
+      },
+      "flags": {
+        "status counts": 4,
+        "requested value missing": 9,
+        "other number": 1
+      },
+      "by_subgroup": {
+        "github": [
+          146,
+          150
+        ],
+        "jira": [
+          140,
+          150
+        ],
+        "full": [
+          120,
+          120
+        ],
+        "status": [
+          52,
+          60
+        ],
+        "title": [
+          58,
+          60
+        ],
+        "totals": [
+          56,
+          60
+        ]
+      },
+      "checks": {
+        "chat": 15,
+        "clarify": 15,
+        "list": 15,
+        "preview": 15
+      },
+      "timing_s": {
+        "median": 0.247662,
+        "p95": 0.3179535
+      },
+      "bytes": 1070593024,
+      "peak_rss": 1276051456,
+      "grounded_delta": {
+        "mean": 0.08333333333333333,
+        "lower": 0.05,
+        "upper": 0.12000000000000001
+      },
+      "projects": {
+        "gain": 16,
+        "loss": 1,
+        "tied": 13,
+        "p": 0.000274658203125,
+        "holm": 0.00054931640625
+      },
+      "stems": {
+        "gain": 4,
+        "loss": 1,
+        "tied": 1,
+        "p": 0.375
+      },
+      "f1_delta": {
+        "mean": 0.05029176354408264,
+        "lower": 0.046709884400169044,
+        "upper": 0.0538388520926237
+      }
+    }
+  }
+}

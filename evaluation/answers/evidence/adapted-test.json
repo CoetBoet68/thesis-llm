@@ -1,0 +1,13 @@
+{
+  "model": "adapted",
+  "sha256": "dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb",
+  "adapter_sha256": "4d23146d13adc24a32de963236eabc1dc390f0b2786300675a9440b72d97f7d5",
+  "bytes": 1070593024,
+  "start": "2026-12-29T10:30:47.987984+00:00",
+  "llama_cpp": "0.3.16",
+  "layers": -1,
+  "threads": 4,
+  "platform": "darwin",
+  "end": "2026-12-29T10:32:15.691421+00:00",
+  "peak_rss": 1276051456
+}

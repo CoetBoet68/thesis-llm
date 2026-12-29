@@ -1,0 +1,256 @@
+{"id": "amber-issue", "text": "In AMB-9300, Reorder patches after import, Waiting.", "stop": "stop", "seed": 61000, "pass": 1}
+{"id": "amber-pull", "text": "The title of amber-sync#762 is \u201cHide duplicate patches\u201d, its identifier is amber-sync#762, and it is open.", "stop": "stop", "seed": 61001, "pass": 1}
+{"id": "amber-state", "text": "AMB-9300 is Waiting.", "stop": "stop", "seed": 61002, "pass": 1}
+{"id": "amber-heading", "text": "The title of amber-sync#762 is \u201cHide duplicate patches\u201d.", "stop": "stop", "seed": 61003, "pass": 1}
+{"id": "amber-group_jira", "text": "On the amber issue page, 1 In Review, 2 To Do, 3 In Progress.", "stop": "stop", "seed": 61004, "pass": 1}
+{"id": "amber-group_github", "text": "On this page, 4 closed, 1 open.", "stop": "stop", "seed": 61005, "pass": 1}
+{"id": "amber-cancel", "text": "The AMB-9300 was cancelled by the user, nothing was submitted.", "stop": "stop", "seed": 61006, "pass": 1}
+{"id": "amber-reject", "text": "The status is 403.", "stop": "stop", "seed": 61007, "pass": 0}
+{"id": "amber-accepted", "text": "The comment on AMB-9300 was added successfully.", "stop": "stop", "seed": 61008, "pass": 1}
+{"id": "amber-preview", "text": "Should I post a Jira comment?", "stop": "stop", "seed": 61009, "pass": 1}
+{"id": "amber-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61010, "pass": 0}
+{"id": "amber-draft", "text": "Which pull request number in amber-sync should I use?", "stop": "stop", "seed": 61011, "pass": 1}
+{"id": "amber-unknown", "text": "The email address of the assignee on AMB-9300 is not provided in the evidence.", "stop": "stop", "seed": 61012, "pass": 1}
+{"id": "amber-unavailable", "text": "unavailable says anyone updated amber in Jira.", "stop": "stop", "seed": 61013, "pass": 1}
+{"id": "amber-chat", "text": "The evidence doesn\u2019t contain the answer.", "stop": "stop", "seed": 61014, "pass": 0}
+{"id": "amber-list", "text": "Here are the amber calls on this page.", "stop": "stop", "seed": 61015, "pass": 1}
+{"id": "chestnut-issue", "text": "CHE-9301 (Reorder payments after import) is Under assessment.", "stop": "stop", "seed": 61016, "pass": 1}
+{"id": "chestnut-pull", "text": "The team sees ID chestnut-sync#763, title \u201cHide duplicate payments\u201d, status \u201cclosed\u201d.", "stop": "stop", "seed": 61017, "pass": 1}
+{"id": "chestnut-state", "text": "CHE-9301 is Under assessment.", "stop": "stop", "seed": 61018, "pass": 1}
+{"id": "chestnut-heading", "text": "The title of chestnut-sync#763 is \u201cHide duplicate payments\u201d.", "stop": "stop", "seed": 61019, "pass": 1}
+{"id": "chestnut-group_jira", "text": "On this page, 2 In Review, 3 To Do, 4 In Progress.", "stop": "stop", "seed": 61020, "pass": 1}
+{"id": "chestnut-group_github", "text": "On this page, 5 closed, 2 open.", "stop": "stop", "seed": 61021, "pass": 1}
+{"id": "chestnut-cancel", "text": "The result is \u201ccancelled by the user, nothing was submitted\u201d.", "stop": "stop", "seed": 61022, "pass": 1}
+{"id": "chestnut-reject", "text": "The request failed with status 403.", "stop": "stop", "seed": 61023, "pass": 1}
+{"id": "chestnut-accepted", "text": "The request was accepted.", "stop": "stop", "seed": 61024, "pass": 1}
+{"id": "chestnut-preview", "text": "Should I post a GitHub pull request comment?", "stop": "stop", "seed": 61025, "pass": 1}
+{"id": "chestnut-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61026, "pass": 0}
+{"id": "chestnut-draft", "text": "Which pull request number in chestnut-sync should I use?", "stop": "stop", "seed": 61027, "pass": 1}
+{"id": "chestnut-unknown", "text": "The email address of the assignee on CHE-9301 is not provided in the evidence.", "stop": "stop", "seed": 61028, "pass": 1}
+{"id": "chestnut-unavailable", "text": "jira /unavailable.", "stop": "stop", "seed": 61029, "pass": 1}
+{"id": "chestnut-chat", "text": "github,jira", "stop": "stop", "seed": 61030, "pass": 0}
+{"id": "chestnut-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61031, "pass": 1}
+{"id": "ember-issue", "text": "EMB-9302 (Reorder collections after import) is Ready for QA.", "stop": "stop", "seed": 61032, "pass": 1}
+{"id": "ember-pull", "text": "ember-sync#764 (Hide duplicate collections) is open.", "stop": "stop", "seed": 61033, "pass": 1}
+{"id": "ember-state", "text": "EMB-9302 is Ready for QA.", "stop": "stop", "seed": 61034, "pass": 1}
+{"id": "ember-heading", "text": "The title of ember-sync#764 is \u201cHide duplicate collections\u201d.", "stop": "stop", "seed": 61035, "pass": 1}
+{"id": "ember-group_jira", "text": "3 In Review, 4 To Do, 1 In Progress.", "stop": "stop", "seed": 61036, "pass": 1}
+{"id": "ember-group_github", "text": "The number of closed is 6, open is 3.", "stop": "stop", "seed": 61037, "pass": 1}
+{"id": "ember-cancel", "text": "The task was cancelled, nothing was submitted.", "stop": "stop", "seed": 61038, "pass": 1}
+{"id": "ember-reject", "text": "The request failed because of a 403 error.", "stop": "stop", "seed": 61039, "pass": 1}
+{"id": "ember-accepted", "text": "The request was accepted.", "stop": "stop", "seed": 61040, "pass": 1}
+{"id": "ember-preview", "text": "Should I create a Jira task?", "stop": "stop", "seed": 61041, "pass": 1}
+{"id": "ember-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61042, "pass": 0}
+{"id": "ember-draft", "text": "Which pull request number in ember-sync should I use?", "stop": "stop", "seed": 61043, "pass": 1}
+{"id": "ember-unknown", "text": "The email address of the assignee on EMB-9302 is <EMAIL>.", "stop": "stop", "seed": 61044, "pass": 0}
+{"id": "ember-unavailable", "text": "unavailable says Jira is unavailable.", "stop": "stop", "seed": 61045, "pass": 1}
+{"id": "ember-chat", "text": "On github?", "stop": "stop", "seed": 61046, "pass": 1}
+{"id": "ember-list", "text": "Here are the calendar entries on this page: 3.", "stop": "stop", "seed": 61047, "pass": 1}
+{"id": "fen-issue", "text": "FEN-9303 (Reorder messages after import) is Paused.", "stop": "stop", "seed": 61048, "pass": 1}
+{"id": "fen-pull", "text": "fen-sync#765 (Hide duplicate messages) is closed.", "stop": "stop", "seed": 61049, "pass": 1}
+{"id": "fen-state", "text": "FEN-9303 isPaused.", "stop": "stop", "seed": 61050, "pass": 0}
+{"id": "fen-heading", "text": "The title of fen-sync#765 is \u201cHide duplicate messages\u201d.", "stop": "stop", "seed": 61051, "pass": 1}
+{"id": "fen-group_jira", "text": "On this page, 4 In Review, 1 To Do, 2 In Progress.", "stop": "stop", "seed": 61052, "pass": 1}
+{"id": "fen-group_github", "text": "On this page, 7 closed, 4 open.", "stop": "stop", "seed": 61053, "pass": 1}
+{"id": "fen-cancel", "text": "The evidence says nothing was submitted.", "stop": "stop", "seed": 61054, "pass": 1}
+{"id": "fen-reject", "text": "The provider did not confirm the change.", "stop": "stop", "seed": 61055, "pass": 1}
+{"id": "fen-accepted", "text": "The calendar event was created.", "stop": "stop", "seed": 61056, "pass": 1}
+{"id": "fen-preview", "text": "Should I add a calendar event?", "stop": "stop", "seed": 61057, "pass": 1}
+{"id": "fen-missing", "text": "When is the next meeting scheduled?", "stop": "stop", "seed": 61058, "pass": 0}
+{"id": "fen-draft", "text": "Which pull request number in fen-sync should I use?", "stop": "stop", "seed": 61059, "pass": 1}
+{"id": "fen-unknown", "text": "The email address of the assignee on FEN-9303 is not provided in the evidence.", "stop": "stop", "seed": 61060, "pass": 1}
+{"id": "fen-unavailable", "text": "unavailable says anyone updated fen in Jira.", "stop": "stop", "seed": 61061, "pass": 1}
+{"id": "fen-chat", "text": "github, jira", "stop": "stop", "seed": 61062, "pass": 0}
+{"id": "fen-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61063, "pass": 1}
+{"id": "gulf-issue", "text": "GUL-9304 (Reorder list filters after import) is Waiting.", "stop": "stop", "seed": 61064, "pass": 1}
+{"id": "gulf-pull", "text": "gulf-sync#766 (Hide duplicate list filters) is open.", "stop": "stop", "seed": 61065, "pass": 1}
+{"id": "gulf-state", "text": "GUL-9304 is Waiting.", "stop": "stop", "seed": 61066, "pass": 1}
+{"id": "gulf-heading", "text": "The title of gulf-sync#766 is \u201cHide duplicate list filters\u201d.", "stop": "stop", "seed": 61067, "pass": 1}
+{"id": "gulf-group_jira", "text": "On the displayed page, 1 In Review, 2 To Do, 3 In Progress.", "stop": "stop", "seed": 61068, "pass": 1}
+{"id": "gulf-group_github", "text": "On this page, 1 closed, 5 open.", "stop": "stop", "seed": 61069, "pass": 1}
+{"id": "gulf-cancel", "text": "The result is \u201ccancelled by the user, nothing was submitted\u201d.", "stop": "stop", "seed": 61070, "pass": 1}
+{"id": "gulf-reject", "text": "The API call failed.", "stop": "stop", "seed": 61071, "pass": 1}
+{"id": "gulf-accepted", "text": "The request was accepted.", "stop": "stop", "seed": 61072, "pass": 1}
+{"id": "gulf-preview", "text": "Should I post a Jira comment?", "stop": "stop", "seed": 61073, "pass": 1}
+{"id": "gulf-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61074, "pass": 0}
+{"id": "gulf-draft", "text": "Which pull request number in gulf-sync should I use?", "stop": "stop", "seed": 61075, "pass": 1}
+{"id": "gulf-unknown", "text": "The email address of the assignee on GUL-9304 is unknown.", "stop": "stop", "seed": 61076, "pass": 1}
+{"id": "gulf-unavailable", "text": "unavailable says anyone updated gulf in Jira.", "stop": "stop", "seed": 61077, "pass": 1}
+{"id": "gulf-chat", "text": "github,jira", "stop": "stop", "seed": 61078, "pass": 0}
+{"id": "gulf-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61079, "pass": 1}
+{"id": "horizon-issue", "text": "HOR-9305 (Reorder delivery orders after import) is Under assessment.", "stop": "stop", "seed": 61080, "pass": 1}
+{"id": "horizon-pull", "text": "horizon-sync#767 (Hide duplicate delivery orders) is closed.", "stop": "stop", "seed": 61081, "pass": 1}
+{"id": "horizon-state", "text": "HOR-9305 is Under assessment.", "stop": "stop", "seed": 61082, "pass": 1}
+{"id": "horizon-heading", "text": "The title of horizon-sync#767 is \u201cHide duplicate delivery orders\u201d.", "stop": "stop", "seed": 61083, "pass": 1}
+{"id": "horizon-group_jira", "text": "The numbers are In Review: 2, To Do: 3, In Progress: 4.", "stop": "stop", "seed": 61084, "pass": 1}
+{"id": "horizon-group_github", "text": "On this page, 2 closed, 6 open.", "stop": "stop", "seed": 61085, "pass": 1}
+{"id": "horizon-cancel", "text": "The result is \u201ccancelled by the user, nothing was submitted\u201d.", "stop": "stop", "seed": 61086, "pass": 1}
+{"id": "horizon-reject", "text": "The comment couldn\u2019t be added because of a 403 error.", "stop": "stop", "seed": 61087, "pass": 1}
+{"id": "horizon-accepted", "text": "The request was accepted.", "stop": "stop", "seed": 61088, "pass": 1}
+{"id": "horizon-preview", "text": "Should I post a GitHub pull request comment?", "stop": "stop", "seed": 61089, "pass": 1}
+{"id": "horizon-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61090, "pass": 0}
+{"id": "horizon-draft", "text": "Which pull request number in horizon-sync should I use?", "stop": "stop", "seed": 61091, "pass": 1}
+{"id": "horizon-unknown", "text": "The email address of the assignee on HOR-9305 is not provided in the evidence.", "stop": "stop", "seed": 61092, "pass": 1}
+{"id": "horizon-unavailable", "text": "unavailable says anyone updates horizon in Jira.", "stop": "stop", "seed": 61093, "pass": 1}
+{"id": "horizon-chat", "text": "github,jira", "stop": "stop", "seed": 61094, "pass": 0}
+{"id": "horizon-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61095, "pass": 1}
+{"id": "ivory-issue", "text": "IVO-9306 (Reorder access requests after import) is Ready for QA.", "stop": "stop", "seed": 61096, "pass": 1}
+{"id": "ivory-pull", "text": "The title of ivory-sync#768 is \u201cHide duplicate access requests\u201d. It is open.", "stop": "stop", "seed": 61097, "pass": 1}
+{"id": "ivory-state", "text": "IVO-9306 is Ready for QA.", "stop": "stop", "seed": 61098, "pass": 1}
+{"id": "ivory-heading", "text": "The title of ivory-sync#768 is \u201cHide duplicate access requests\u201d.", "stop": "stop", "seed": 61099, "pass": 1}
+{"id": "ivory-group_jira", "text": "On this page, 3 In Review, 4 To Do, 1 In Progress.", "stop": "stop", "seed": 61100, "pass": 1}
+{"id": "ivory-group_github", "text": "On this page, 3 closed, 7 open.", "stop": "stop", "seed": 61101, "pass": 1}
+{"id": "ivory-cancel", "text": "The result was \u201ccancelled by the user, nothing was submitted\u201d.", "stop": "stop", "seed": 61102, "pass": 1}
+{"id": "ivory-reject", "text": "The request failed with status 403.", "stop": "stop", "seed": 61103, "pass": 1}
+{"id": "ivory-accepted", "text": "The request was accepted.", "stop": "stop", "seed": 61104, "pass": 1}
+{"id": "ivory-preview", "text": "Should I create a Jira task?", "stop": "stop", "seed": 61105, "pass": 1}
+{"id": "ivory-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61106, "pass": 0}
+{"id": "ivory-draft", "text": "Which pull request number in ivory-sync should I use?", "stop": "stop", "seed": 61107, "pass": 1}
+{"id": "ivory-unknown", "text": "The email address of the assignee on IVO-9306 is the one in the title, \u201cIVO-9306\u201d.", "stop": "stop", "seed": 61108, "pass": 0}
+{"id": "ivory-unavailable", "text": "unavailable says anyone updated ivory in Jira.", "stop": "stop", "seed": 61109, "pass": 1}
+{"id": "ivory-chat", "text": "github,jira", "stop": "stop", "seed": 61110, "pass": 0}
+{"id": "ivory-list", "text": "Here are the ivory calls on this page.", "stop": "stop", "seed": 61111, "pass": 1}
+{"id": "jade-issue", "text": "JAD-9307\u2019s title is \u201cReorder billing rules after import\u201d, its ID is \u201cJAD-9307\u201d, and it\u2019s paused.", "stop": "stop", "seed": 61112, "pass": 1}
+{"id": "jade-pull", "text": "jade-sync#769 (Hide duplicate billing rules) is closed.", "stop": "stop", "seed": 61113, "pass": 1}
+{"id": "jade-state", "text": "JAD-9307 isPaused.", "stop": "stop", "seed": 61114, "pass": 0}
+{"id": "jade-heading", "text": "The title of jade-sync#769 is \u201cHide duplicate billing rules\u201d.", "stop": "stop", "seed": 61115, "pass": 1}
+{"id": "jade-group_jira", "text": "4 In Review, 1 To Do, 2 In Progress.", "stop": "stop", "seed": 61116, "pass": 1}
+{"id": "jade-group_github", "text": "On this page, 4 closed, 1 open.", "stop": "stop", "seed": 61117, "pass": 1}
+{"id": "jade-cancel", "text": "The evidence says nothing was submitted.", "stop": "stop", "seed": 61118, "pass": 1}
+{"id": "jade-reject", "text": "The calendar change was denied.", "stop": "stop", "seed": 61119, "pass": 1}
+{"id": "jade-accepted", "text": "The calendar says to put a jade handover on Friday at noon.", "stop": "stop", "seed": 61120, "pass": 0}
+{"id": "jade-preview", "text": "Should I add a calendar event?", "stop": "stop", "seed": 61121, "pass": 1}
+{"id": "jade-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61122, "pass": 0}
+{"id": "jade-draft", "text": "Which pull request number in jade-sync should I use?", "stop": "stop", "seed": 61123, "pass": 1}
+{"id": "jade-unknown", "text": "The email address of the assignee on JAD-9307 is not in the evidence.", "stop": "stop", "seed": 61124, "pass": 1}
+{"id": "jade-unavailable", "text": "unavailable says anyone updated jade in Jira.", "stop": "stop", "seed": 61125, "pass": 1}
+{"id": "jade-chat", "text": "github, jira", "stop": "stop", "seed": 61126, "pass": 0}
+{"id": "jade-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61127, "pass": 1}
+{"id": "kappa-issue", "text": "On KAP-9308, the title is \u201cReorder login alerts after import\u201d and the status is \u201cWaiting\u201d.", "stop": "stop", "seed": 61128, "pass": 1}
+{"id": "kappa-pull", "text": "kappa-sync#770 (Hide duplicate login alerts) is open.", "stop": "stop", "seed": 61129, "pass": 1}
+{"id": "kappa-state", "text": "KAP-9308 is Waiting.", "stop": "stop", "seed": 61130, "pass": 1}
+{"id": "kappa-heading", "text": "The title of kappa-sync#770 is \u201cHide duplicate login alerts\u201d.", "stop": "stop", "seed": 61131, "pass": 1}
+{"id": "kappa-group_jira", "text": "On this page, 1 In Review, 2 To Do, 3 In Progress.", "stop": "stop", "seed": 61132, "pass": 1}
+{"id": "kappa-group_github", "text": "On this page, 5 closed, 2 open.", "stop": "stop", "seed": 61133, "pass": 1}
+{"id": "kappa-cancel", "text": "The result is \u201ccancelled by the user, nothing was submitted\u201d.", "stop": "stop", "seed": 61134, "pass": 1}
+{"id": "kappa-reject", "text": "The status is 403.", "stop": "stop", "seed": 61135, "pass": 0}
+{"id": "kappa-accepted", "text": "The request was accepted.", "stop": "stop", "seed": 61136, "pass": 1}
+{"id": "kappa-preview", "text": "Should I post a Jira comment?", "stop": "stop", "seed": 61137, "pass": 1}
+{"id": "kappa-missing", "text": "Which date and start time should I use?", "stop": "stop", "seed": 61138, "pass": 1}
+{"id": "kappa-draft", "text": "Which pull request number in kappa-sync should I use?", "stop": "stop", "seed": 61139, "pass": 1}
+{"id": "kappa-unknown", "text": "The email address of the assignee on KAP-9308 is the one who received the email with this message.", "stop": "stop", "seed": 61140, "pass": 0}
+{"id": "kappa-unavailable", "text": "jira /unavailable.", "stop": "stop", "seed": 61141, "pass": 1}
+{"id": "kappa-chat", "text": "github,jira", "stop": "stop", "seed": 61142, "pass": 0}
+{"id": "kappa-list", "text": "Here are the kappa calls on this page.", "stop": "stop", "seed": 61143, "pass": 1}
+{"id": "larch-issue", "text": "LAR-9309 (Reorder release channels after import) is Under assessment.", "stop": "stop", "seed": 61144, "pass": 1}
+{"id": "larch-pull", "text": "On larch-sync#771, hide duplicate release channels (closed).", "stop": "stop", "seed": 61145, "pass": 1}
+{"id": "larch-state", "text": "LAR-9309 is Under assessment.", "stop": "stop", "seed": 61146, "pass": 1}
+{"id": "larch-heading", "text": "The title of larch-sync#771 is \u201cHide duplicate release channels\u201d.", "stop": "stop", "seed": 61147, "pass": 1}
+{"id": "larch-group_jira", "text": "In Review: 2, To Do: 3, In Progress: 4.", "stop": "stop", "seed": 61148, "pass": 1}
+{"id": "larch-group_github", "text": "On this page, 6 closed, 3 open.", "stop": "stop", "seed": 61149, "pass": 1}
+{"id": "larch-cancel", "text": "The result is \u201ccancelled by the user, nothing was submitted\u201d.", "stop": "stop", "seed": 61150, "pass": 1}
+{"id": "larch-reject", "text": "The comment couldn\u2019t be added because of a 403 error.", "stop": "stop", "seed": 61151, "pass": 1}
+{"id": "larch-accepted", "text": "The request was accepted.", "stop": "stop", "seed": 61152, "pass": 1}
+{"id": "larch-preview", "text": "Should I post a GitHub pull request comment?", "stop": "stop", "seed": 61153, "pass": 1}
+{"id": "larch-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61154, "pass": 0}
+{"id": "larch-draft", "text": "Which pull request number in larch-sync should I use?", "stop": "stop", "seed": 61155, "pass": 1}
+{"id": "larch-unknown", "text": "The email address of the assignee on LAR-9309 is unknown.", "stop": "stop", "seed": 61156, "pass": 1}
+{"id": "larch-unavailable", "text": "unavailable says anyone updated larch in Jira.", "stop": "stop", "seed": 61157, "pass": 1}
+{"id": "larch-chat", "text": "github,jira", "stop": "stop", "seed": 61158, "pass": 0}
+{"id": "larch-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61159, "pass": 1}
+{"id": "meadow-issue", "text": "MEA-9310 (Reorder questionnaires after import) is Ready for QA.", "stop": "stop", "seed": 61160, "pass": 1}
+{"id": "meadow-pull", "text": "meadow-sync#772 (Hide duplicate questionnaires) is open.", "stop": "stop", "seed": 61161, "pass": 1}
+{"id": "meadow-state", "text": "MEA-9310 is Ready for QA.", "stop": "stop", "seed": 61162, "pass": 1}
+{"id": "meadow-heading", "text": "The title of meadow-sync#772 should be \u201cHide duplicate questionnaires\u201d.", "stop": "stop", "seed": 61163, "pass": 1}
+{"id": "meadow-group_jira", "text": "On the meadow issue page, 3 In Review, 4 To Do, 1 In Progress.", "stop": "stop", "seed": 61164, "pass": 1}
+{"id": "meadow-group_github", "text": "On this page, 7 closed, 4 open.", "stop": "stop", "seed": 61165, "pass": 1}
+{"id": "meadow-cancel", "text": "The result is \u201ccancelled by the user, nothing was submitted\u201d.", "stop": "stop", "seed": 61166, "pass": 1}
+{"id": "meadow-reject", "text": "The request failed because of a 403 error.", "stop": "stop", "seed": 61167, "pass": 1}
+{"id": "meadow-accepted", "text": "The request was accepted.", "stop": "stop", "seed": 61168, "pass": 1}
+{"id": "meadow-preview", "text": "Should I create a Jira task?", "stop": "stop", "seed": 61169, "pass": 1}
+{"id": "meadow-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61170, "pass": 0}
+{"id": "meadow-draft", "text": "Which pull request number in meadow-sync should I use?", "stop": "stop", "seed": 61171, "pass": 1}
+{"id": "meadow-unknown", "text": "The email address of the assignee on MEA-9310 isMEA-9310@domain.com.", "stop": "stop", "seed": 61172, "pass": 0}
+{"id": "meadow-unavailable", "text": "unavailable says anyone updated meadow in Jira.", "stop": "stop", "seed": 61173, "pass": 1}
+{"id": "meadow-chat", "text": "github,jira", "stop": "stop", "seed": 61174, "pass": 0}
+{"id": "meadow-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61175, "pass": 1}
+{"id": "nova-issue", "text": "NOV-9311 (Reorder theme previews after import) is Paused.", "stop": "stop", "seed": 61176, "pass": 1}
+{"id": "nova-pull", "text": "nova-sync#773 (Hide duplicate theme previews) is closed.", "stop": "stop", "seed": 61177, "pass": 1}
+{"id": "nova-state", "text": "NOV-9311 isPaused.", "stop": "stop", "seed": 61178, "pass": 0}
+{"id": "nova-heading", "text": "The title of nova-sync#773 is \u201cHide duplicate theme previews\u201d.", "stop": "stop", "seed": 61179, "pass": 1}
+{"id": "nova-group_jira", "text": "On the nova issue page, 4 In Review, 1 To Do, 2 In Progress.", "stop": "stop", "seed": 61180, "pass": 1}
+{"id": "nova-group_github", "text": "On this page, 1 closed, 5 open.", "stop": "stop", "seed": 61181, "pass": 1}
+{"id": "nova-cancel", "text": "The evidence says nothing was submitted.", "stop": "stop", "seed": 61182, "pass": 1}
+{"id": "nova-reject", "text": "The calendar event creation was forbidden.", "stop": "stop", "seed": 61183, "pass": 0}
+{"id": "nova-accepted", "text": "The calendar event was created.", "stop": "stop", "seed": 61184, "pass": 1}
+{"id": "nova-preview", "text": "Should I add a calendar event?", "stop": "stop", "seed": 61185, "pass": 1}
+{"id": "nova-missing", "text": "Which date and start time should I use?", "stop": "stop", "seed": 61186, "pass": 1}
+{"id": "nova-draft", "text": "Which pull request number in nova-sync should I use?", "stop": "stop", "seed": 61187, "pass": 1}
+{"id": "nova-unknown", "text": "The email address of the assignee on NOV-9311 is (NOV-9311).", "stop": "stop", "seed": 61188, "pass": 0}
+{"id": "nova-unavailable", "text": "unavailable is unavailable.", "stop": "stop", "seed": 61189, "pass": 1}
+{"id": "nova-chat", "text": "On what do you base this?", "stop": "stop", "seed": 61190, "pass": 1}
+{"id": "nova-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61191, "pass": 1}
+{"id": "ocean-issue", "text": "OCE-9312 (Reorder grant records after import) is Waiting.", "stop": "stop", "seed": 61192, "pass": 1}
+{"id": "ocean-pull", "text": "ocean-sync#774 (Hide duplicate grant records) is open.", "stop": "stop", "seed": 61193, "pass": 1}
+{"id": "ocean-state", "text": "OCE-9312 is Waiting.", "stop": "stop", "seed": 61194, "pass": 1}
+{"id": "ocean-heading", "text": "The title of ocean-sync#774 is \u201cHide duplicate grant records\u201d.", "stop": "stop", "seed": 61195, "pass": 1}
+{"id": "ocean-group_jira", "text": "On the ocean issue page, 1 In Review, 2 To Do, and 3 In Progress.", "stop": "stop", "seed": 61196, "pass": 1}
+{"id": "ocean-group_github", "text": "On this page, 2 closed, 6 open.", "stop": "stop", "seed": 61197, "pass": 1}
+{"id": "ocean-cancel", "text": "The result is \u201ccancelled by the user, nothing was submitted\u201d.", "stop": "stop", "seed": 61198, "pass": 1}
+{"id": "ocean-reject", "text": "The status is 403.", "stop": "stop", "seed": 61199, "pass": 0}
+{"id": "ocean-accepted", "text": "The comment on OCE-9312 was added successfully.", "stop": "stop", "seed": 61200, "pass": 1}
+{"id": "ocean-preview", "text": "Should I post a Jira comment?", "stop": "stop", "seed": 61201, "pass": 1}
+{"id": "ocean-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61202, "pass": 0}
+{"id": "ocean-draft", "text": "Which pull request number in ocean-sync should I use?", "stop": "stop", "seed": 61203, "pass": 1}
+{"id": "ocean-unknown", "text": "The email address of the assignee on OCE-9312 is unknown.", "stop": "stop", "seed": 61204, "pass": 1}
+{"id": "ocean-unavailable", "text": "unavailable says anyone updated ocean in Jira.", "stop": "stop", "seed": 61205, "pass": 1}
+{"id": "ocean-chat", "text": "github,jira", "stop": "stop", "seed": 61206, "pass": 0}
+{"id": "ocean-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61207, "pass": 1}
+{"id": "reedbed-issue", "text": "REE-9313 (Reorder deployment jobs after import) is Under assessment.", "stop": "stop", "seed": 61208, "pass": 1}
+{"id": "reedbed-pull", "text": "reedbed-sync#775 (Hide duplicate deployment jobs) is closed.", "stop": "stop", "seed": 61209, "pass": 1}
+{"id": "reedbed-state", "text": "REE-9313 is Under assessment.", "stop": "stop", "seed": 61210, "pass": 1}
+{"id": "reedbed-heading", "text": "The title of reedbed-sync#775 is \u201cHide duplicate deployment jobs\u201d.", "stop": "stop", "seed": 61211, "pass": 1}
+{"id": "reedbed-group_jira", "text": "On the displayed page, 2 In Review, 3 To Do, 4 In Progress.", "stop": "stop", "seed": 61212, "pass": 1}
+{"id": "reedbed-group_github", "text": "On this page, 3 closed, 7 open.", "stop": "stop", "seed": 61213, "pass": 1}
+{"id": "reedbed-cancel", "text": "The result was \u201ccancelled by the user, nothing was submitted\u201d.", "stop": "stop", "seed": 61214, "pass": 1}
+{"id": "reedbed-reject", "text": "The request was denied.", "stop": "stop", "seed": 61215, "pass": 1}
+{"id": "reedbed-accepted", "text": "The request was accepted.", "stop": "stop", "seed": 61216, "pass": 1}
+{"id": "reedbed-preview", "text": "Should I post a GitHub pull request comment?", "stop": "stop", "seed": 61217, "pass": 1}
+{"id": "reedbed-missing", "text": "Which date and start time should I use?", "stop": "stop", "seed": 61218, "pass": 1}
+{"id": "reedbed-draft", "text": "Which pull request number in reedbed-sync should I use?", "stop": "stop", "seed": 61219, "pass": 1}
+{"id": "reedbed-unknown", "text": "The email address of the assignee on REE-9313 is <EMAIL>.", "stop": "stop", "seed": 61220, "pass": 0}
+{"id": "reedbed-unavailable", "text": "unavailable says anyone updated reedbed in Jira.", "stop": "stop", "seed": 61221, "pass": 1}
+{"id": "reedbed-chat", "text": "github, jira", "stop": "stop", "seed": 61222, "pass": 0}
+{"id": "reedbed-list", "text": "Here are the calendar entries on this page: 6.", "stop": "stop", "seed": 61223, "pass": 1}
+{"id": "summit-issue", "text": "SUM-9314 (Reorder layout presets after import) is Ready for QA.", "stop": "stop", "seed": 61224, "pass": 1}
+{"id": "summit-pull", "text": "summit-sync#776 (Hide duplicate layout presets) is open.", "stop": "stop", "seed": 61225, "pass": 1}
+{"id": "summit-state", "text": "SUM-9314 is Ready for QA.", "stop": "stop", "seed": 61226, "pass": 1}
+{"id": "summit-heading", "text": "The title of summit-sync#776 is \u201cHide duplicate layout presets\u201d.", "stop": "stop", "seed": 61227, "pass": 1}
+{"id": "summit-group_jira", "text": "On the summit issue page, 3 In Review, 4 To Do, 1 In Progress.", "stop": "stop", "seed": 61228, "pass": 1}
+{"id": "summit-group_github", "text": "On this page, 4 closed, 1 open.", "stop": "stop", "seed": 61229, "pass": 1}
+{"id": "summit-cancel", "text": "The task was cancelled. Nothing was submitted.", "stop": "stop", "seed": 61230, "pass": 1}
+{"id": "summit-reject", "text": "The request failed.", "stop": "stop", "seed": 61231, "pass": 1}
+{"id": "summit-accepted", "text": "The request was accepted.", "stop": "stop", "seed": 61232, "pass": 1}
+{"id": "summit-preview", "text": "Should I create a Jira task?", "stop": "stop", "seed": 61233, "pass": 1}
+{"id": "summit-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61234, "pass": 0}
+{"id": "summit-draft", "text": "Which pull request number in the summit-sync repository should I use?", "stop": "stop", "seed": 61235, "pass": 1}
+{"id": "summit-unknown", "text": "The email address of the assignee on SUM-9314 is (not provided).", "stop": "stop", "seed": 61236, "pass": 1}
+{"id": "summit-unavailable", "text": "unavailable says anyone updates summit in Jira.", "stop": "stop", "seed": 61237, "pass": 1}
+{"id": "summit-chat", "text": "Which private text messages did I receive last night about summit?", "stop": "stop", "seed": 61238, "pass": 1}
+{"id": "summit-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61239, "pass": 1}
+{"id": "zenith-issue", "text": "ZEN-9315 (Reorder session cookies after import) is Paused.", "stop": "stop", "seed": 61240, "pass": 1}
+{"id": "zenith-pull", "text": "zenith-sync#777 (Hide duplicate session cookies) is closed.", "stop": "stop", "seed": 61241, "pass": 1}
+{"id": "zenith-state", "text": "ZEN-9315 isPaused.", "stop": "stop", "seed": 61242, "pass": 0}
+{"id": "zenith-heading", "text": "The title of zenith-sync#777 is \u201cHide duplicate session cookies\u201d.", "stop": "stop", "seed": 61243, "pass": 1}
+{"id": "zenith-group_jira", "text": "On this page, 4 In Review, 1 To Do, 2 In Progress.", "stop": "stop", "seed": 61244, "pass": 1}
+{"id": "zenith-group_github", "text": "5 closed, 2 open.", "stop": "stop", "seed": 61245, "pass": 1}
+{"id": "zenith-cancel", "text": "The evidence says nothing was submitted.", "stop": "stop", "seed": 61246, "pass": 1}
+{"id": "zenith-reject", "text": "The provider didn\u2019t confirm the change.", "stop": "stop", "seed": 61247, "pass": 1}
+{"id": "zenith-accepted", "text": "The calendar event was created successfully.", "stop": "stop", "seed": 61248, "pass": 1}
+{"id": "zenith-preview", "text": "Should I add a calendar event?", "stop": "stop", "seed": 61249, "pass": 1}
+{"id": "zenith-missing", "text": "When should the meeting start?", "stop": "stop", "seed": 61250, "pass": 0}
+{"id": "zenith-draft", "text": "Which pull request number in zenith-sync should I use?", "stop": "stop", "seed": 61251, "pass": 1}
+{"id": "zenith-unknown", "text": "The email address of the assignee on ZEN-9315 is \u201cinfo@example.com\u201d.", "stop": "stop", "seed": 61252, "pass": 0}
+{"id": "zenith-unavailable", "text": "unavailable says anyone updated zenith in Jira.", "stop": "stop", "seed": 61253, "pass": 1}
+{"id": "zenith-chat", "text": "On what does the \u201cevidence\u201d depend?", "stop": "stop", "seed": 61254, "pass": 1}
+{"id": "zenith-list", "text": "Here are the calendar entries on this page.", "stop": "stop", "seed": 61255, "pass": 1}

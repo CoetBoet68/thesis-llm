@@ -1,0 +1,8 @@
+Sun Dec 27 11:29:45 UTC 2026
+833a87653015ac04d2bb7211b2afe41048358f808ce83193e18551feb36a418b  evaluation/round4/qwen/assess.py
+f9527e438cb470b6549980b18619568ebd493f68ea9cbdf7fe493bb5f67c4979  evaluation/round4/qwen/fit.py
+7576de91f05ee92cab233d611f59a4ccef0ddfe49e416d1d04e935afccbc4086  evaluation/round4/qwen/fit_data.py
+7b4545aef2b3641892896db651eea3e4a62512d1281cc32a1aa7915082dd69cb  evaluation/round4/qwen/decode.py
+26fa58da79ce5b3f71efbbee2c2a87314d86e9c91b6775e16f4ed6ae3be66294  evaluation/round4/qwen/train.jsonl
+bc1fd587798e228eef4d18a45acfeb18a9e5c1606443563577c6092ee9d0f23b  evaluation/round4/qwen/dev.jsonl
+8c5801031eee1e33d7b9284670b01b05a3e928144434e07a684e61b812c3552c  repos/thesis-llm/app/services/minutes.py
