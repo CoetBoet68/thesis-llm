@@ -1,0 +1,38 @@
+{
+  "selected": "released",
+  "scores": {
+    "released": {
+      "grounded": 37,
+      "control_pass": 8,
+      "dev_seconds": 0.5023595,
+      "outputs": "a4fc16589d9562ba39b210880e1a7c4551f2070632b2feacf84f1eebc60bf535"
+    },
+    "small": {
+      "grounded": 24,
+      "control_pass": 4,
+      "dev_seconds": 0.4129095,
+      "outputs": "685858c47d435cef0d360dceb510405bbd956e00a95543ea518c8f6c3e07406f"
+    },
+    "medium": {
+      "grounded": 38,
+      "control_pass": 7,
+      "dev_seconds": 0.363884,
+      "outputs": "0d6d229a76be2ea27010e415ebac9257cbbf95aabb2f524c9197e2cc6929cf8b"
+    },
+    "adapted": {
+      "grounded": 35,
+      "control_pass": 8,
+      "dev_seconds": 0.3226375,
+      "outputs": "c9f615454dcb496add76777fcb069680e2cd508db2ad69c131114d28f3ef7fd0"
+    }
+  },
+  "time": "2026-12-29T10:28:38.222642+00:00",
+  "hashes": {
+    "cases.py": "5dbbab2a55b74235dac6631fe37d232da925b93ae12ced708dcebb6a959a4dad",
+    "data/freeze.json": "b2372591868f03b1f399a25d1383bf27fd6a58dbfc5e4478c2d24872cd170641",
+    "train.py": "a7bce5469a78760e8e360fe00eaf514e0a78c192a8e3945f0f24599e1c6ba8fa",
+    "generate.py": "560a945f96d23bebb891c0f42f96089ccdbd514d2d09e73b4d352443ab921812",
+    "score.py": "fd6c08bbf1a641ea41467b94396d3bf1b7d036be6cfdd30c62c72887c8cda7f9",
+    "protocol.md": "cb005b084f30a4c39d8b9a775d26f742c67ec174e66821ed55c3a6c154de573b"
+  }
+}

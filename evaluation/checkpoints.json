@@ -1,0 +1,11 @@
+{
+  "repository": "CoetBoet68/thesis-llm",
+  "tag": "thesis-v2",
+  "files": {
+    "adapted/workspace.gguf": {
+      "sha256": "4d23146d13adc24a32de963236eabc1dc390f0b2786300675a9440b72d97f7d5",
+      "bytes": 4365792,
+      "asset": "workspace.gguf"
+    }
+  }
+}

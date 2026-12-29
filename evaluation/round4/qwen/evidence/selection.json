@@ -1,0 +1,110 @@
+{
+  "trials": {
+    "base": {
+      "n": 32,
+      "exact": 3,
+      "invalid": 26,
+      "spurious_when_empty": 0,
+      "statements": 224,
+      "true_positive": 2,
+      "false_positive": 1,
+      "false_negative": 42,
+      "precision": 0.6666666666666666,
+      "recall": 0.045454545454545456,
+      "by_type": {}
+    },
+    "primary": {
+      "n": 32,
+      "exact": 27,
+      "invalid": 0,
+      "spurious_when_empty": 3,
+      "statements": 224,
+      "true_positive": 43,
+      "false_positive": 4,
+      "false_negative": 1,
+      "precision": 0.9148936170212766,
+      "recall": 0.9772727272727273,
+      "by_type": {},
+      "teacher_correct": [
+        17,
+        20,
+        25
+      ],
+      "step": 144,
+      "best_exact": 25,
+      "rate": 0.0002,
+      "rank": 8,
+      "seed": 4581
+    },
+    "repeat": {
+      "n": 32,
+      "exact": 28,
+      "invalid": 0,
+      "spurious_when_empty": 0,
+      "statements": 224,
+      "true_positive": 41,
+      "false_positive": 1,
+      "false_negative": 3,
+      "precision": 0.9761904761904762,
+      "recall": 0.9318181818181818,
+      "by_type": {},
+      "teacher_correct": [
+        17,
+        26,
+        27
+      ],
+      "step": 144,
+      "best_exact": 27,
+      "rate": 0.0002,
+      "rank": 8,
+      "seed": 4521
+    },
+    "small": {
+      "n": 32,
+      "exact": 25,
+      "invalid": 0,
+      "spurious_when_empty": 3,
+      "statements": 224,
+      "true_positive": 40,
+      "false_positive": 4,
+      "false_negative": 4,
+      "precision": 0.9090909090909091,
+      "recall": 0.9090909090909091,
+      "by_type": {},
+      "teacher_correct": [
+        9,
+        17,
+        24
+      ],
+      "step": 144,
+      "best_exact": 24,
+      "rate": 0.0002,
+      "rank": 4,
+      "seed": 4581
+    },
+    "slow": {
+      "n": 32,
+      "exact": 22,
+      "invalid": 0,
+      "spurious_when_empty": 3,
+      "statements": 224,
+      "true_positive": 38,
+      "false_positive": 6,
+      "false_negative": 6,
+      "precision": 0.8636363636363636,
+      "recall": 0.8636363636363636,
+      "by_type": {},
+      "teacher_correct": [
+        8,
+        15,
+        20
+      ],
+      "step": 144,
+      "best_exact": 20,
+      "rate": 8e-05,
+      "rank": 8,
+      "seed": 4581
+    }
+  },
+  "selected": "repeat"
+}

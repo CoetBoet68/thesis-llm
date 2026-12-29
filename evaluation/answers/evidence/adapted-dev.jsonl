@@ -1,0 +1,48 @@
+{"id": "dev-00-0", "seed": 6100, "text": "QUT-3000 (Organise package source) is To Do.", "seconds": 0.629492, "stop": "stop", "usage": {"prompt_tokens": 134, "completion_tokens": 17, "total_tokens": 151}}
+{"id": "dev-00-1", "seed": 6101, "text": "QUT-3001 reached “In Progress”.", "seconds": 0.463542, "stop": "stop", "usage": {"prompt_tokens": 130, "completion_tokens": 12, "total_tokens": 142}}
+{"id": "dev-00-2", "seed": 6102, "text": "The heading that belongs to QUT-3002 is “Blocked”.", "seconds": 0.579491, "stop": "stop", "usage": {"prompt_tokens": 129, "completion_tokens": 16, "total_tokens": 145}}
+{"id": "dev-00-3", "seed": 6103, "text": "QUT-3003 (Draft object imports) is In Review.", "seconds": 0.518757, "stop": "stop", "usage": {"prompt_tokens": 133, "completion_tokens": 16, "total_tokens": 149}}
+{"id": "dev-00-4", "seed": 6104, "text": "On this page, 2 To Do.", "seconds": 0.328944, "stop": "stop", "usage": {"prompt_tokens": 112, "completion_tokens": 9, "total_tokens": 121}}
+{"id": "dev-00-5", "seed": 6105, "text": "quilt#3005 (Generate default folders) is closed.", "seconds": 0.543346, "stop": "stop", "usage": {"prompt_tokens": 131, "completion_tokens": 15, "total_tokens": 146}}
+{"id": "dev-00-6", "seed": 6106, "text": "quilt#3006 was open.", "seconds": 0.439527, "stop": "stop", "usage": {"prompt_tokens": 128, "completion_tokens": 10, "total_tokens": 138}}
+{"id": "dev-00-7", "seed": 6107, "text": "The title of quilt#3007 is “Locate default folders”.", "seconds": 0.628374, "stop": "stop", "usage": {"prompt_tokens": 128, "completion_tokens": 16, "total_tokens": 144}}
+{"id": "dev-00-8", "seed": 6108, "text": "quilt#3008 (Promote reply tracking) is open.", "seconds": 0.645498, "stop": "stop", "usage": {"prompt_tokens": 132, "completion_tokens": 16, "total_tokens": 148}}
+{"id": "dev-00-9", "seed": 6109, "text": "On this page, 1 closed.", "seconds": 0.301301, "stop": "stop", "usage": {"prompt_tokens": 112, "completion_tokens": 8, "total_tokens": 120}}
+{"id": "dev-01-0", "seed": 6110, "text": "RED-3010 (Confirm object imports) is In Progress.", "seconds": 0.510825, "stop": "stop", "usage": {"prompt_tokens": 131, "completion_tokens": 15, "total_tokens": 146}}
+{"id": "dev-01-1", "seed": 6111, "text": "RED-3011 was Blocked.", "seconds": 0.402664, "stop": "stop", "usage": {"prompt_tokens": 126, "completion_tokens": 9, "total_tokens": 135}}
+{"id": "dev-01-2", "seed": 6112, "text": "The heading that belongs to RED-3012 is “In Review”.", "seconds": 0.616839, "stop": "stop", "usage": {"prompt_tokens": 127, "completion_tokens": 16, "total_tokens": 143}}
+{"id": "dev-01-3", "seed": 6113, "text": "RED-3013 (Revisit object imports) is Done.", "seconds": 0.588566, "stop": "stop", "usage": {"prompt_tokens": 131, "completion_tokens": 15, "total_tokens": 146}}
+{"id": "dev-01-4", "seed": 6114, "text": "On this page, 5 In Progress, 3 In Review.", "seconds": 0.411322, "stop": "stop", "usage": {"prompt_tokens": 116, "completion_tokens": 14, "total_tokens": 130}}
+{"id": "dev-01-5", "seed": 6115, "text": "reed#3015 (Generate reply tracking) is open.", "seconds": 0.299797, "stop": "stop", "usage": {"prompt_tokens": 131, "completion_tokens": 14, "total_tokens": 145}}
+{"id": "dev-01-6", "seed": 6116, "text": "reed#3016 reached closed.", "seconds": 0.220761, "stop": "stop", "usage": {"prompt_tokens": 128, "completion_tokens": 9, "total_tokens": 137}}
+{"id": "dev-01-7", "seed": 6117, "text": "The heading “Generate package source” belongs to reed#3017.", "seconds": 0.353322, "stop": "stop", "usage": {"prompt_tokens": 127, "completion_tokens": 17, "total_tokens": 144}}
+{"id": "dev-01-8", "seed": 6118, "text": "reed#3018 (Revisit package source) is closed.", "seconds": 0.352596, "stop": "stop", "usage": {"prompt_tokens": 132, "completion_tokens": 15, "total_tokens": 147}}
+{"id": "dev-01-9", "seed": 6119, "text": "On this page, 8 closed, 7 open.", "seconds": 0.254479, "stop": "stop", "usage": {"prompt_tokens": 115, "completion_tokens": 12, "total_tokens": 127}}
+{"id": "dev-02-0", "seed": 6120, "text": "SHL-3020 (Confirm reply tracking) is Blocked.", "seconds": 0.336579, "stop": "stop", "usage": {"prompt_tokens": 132, "completion_tokens": 15, "total_tokens": 147}}
+{"id": "dev-02-1", "seed": 6121, "text": "SHL-3021 reached “In Review”.", "seconds": 0.263397, "stop": "stop", "usage": {"prompt_tokens": 130, "completion_tokens": 12, "total_tokens": 142}}
+{"id": "dev-02-2", "seed": 6122, "text": "The heading that belongs to SHL-3022 is “Done”.", "seconds": 0.327253, "stop": "stop", "usage": {"prompt_tokens": 129, "completion_tokens": 16, "total_tokens": 145}}
+{"id": "dev-02-3", "seed": 6123, "text": "SHL-3023 (Tune package source) is To Do.", "seconds": 0.322706, "stop": "stop", "usage": {"prompt_tokens": 134, "completion_tokens": 17, "total_tokens": 151}}
+{"id": "dev-02-4", "seed": 6124, "text": "On this page, 3 Blocked, 4 To Do.", "seconds": 0.281405, "stop": "stop", "usage": {"prompt_tokens": 115, "completion_tokens": 13, "total_tokens": 128}}
+{"id": "dev-02-5", "seed": 6125, "text": "shell#3025 (Confirm package source) is closed.", "seconds": 0.330415, "stop": "stop", "usage": {"prompt_tokens": 130, "completion_tokens": 14, "total_tokens": 144}}
+{"id": "dev-02-6", "seed": 6126, "text": "shell#3026 was open.", "seconds": 0.220228, "stop": "stop", "usage": {"prompt_tokens": 127, "completion_tokens": 9, "total_tokens": 136}}
+{"id": "dev-02-7", "seed": 6127, "text": "The heading “Closed Issues” belongs to shell#3027.", "seconds": 0.322569, "stop": "stop", "usage": {"prompt_tokens": 127, "completion_tokens": 15, "total_tokens": 142}}
+{"id": "dev-02-8", "seed": 6128, "text": "shell#3028 (Confirm default folders) is open.", "seconds": 0.298179, "stop": "stop", "usage": {"prompt_tokens": 130, "completion_tokens": 14, "total_tokens": 144}}
+{"id": "dev-02-9", "seed": 6129, "text": "On this page, 4 open, 8 closed.", "seconds": 0.341362, "stop": "stop", "usage": {"prompt_tokens": 115, "completion_tokens": 12, "total_tokens": 127}}
+{"id": "dev-03-0", "seed": 6130, "text": "THE-3030 (Promote package source) is In Review.", "seconds": 0.291626, "stop": "stop", "usage": {"prompt_tokens": 132, "completion_tokens": 16, "total_tokens": 148}}
+{"id": "dev-03-1", "seed": 6131, "text": "THE-3031 reached Done.", "seconds": 0.229582, "stop": "stop", "usage": {"prompt_tokens": 126, "completion_tokens": 9, "total_tokens": 135}}
+{"id": "dev-03-2", "seed": 6132, "text": "THE-3032 belongs to THE-3032.", "seconds": 0.272647, "stop": "stop", "usage": {"prompt_tokens": 127, "completion_tokens": 15, "total_tokens": 142}}
+{"id": "dev-03-3", "seed": 6133, "text": "THE-3033 (Organise default folders) is In Progress.", "seconds": 0.338883, "stop": "stop", "usage": {"prompt_tokens": 132, "completion_tokens": 16, "total_tokens": 148}}
+{"id": "dev-03-4", "seed": 6134, "text": "On this page, 5 Done, 7 In Review.", "seconds": 0.293576, "stop": "stop", "usage": {"prompt_tokens": 116, "completion_tokens": 13, "total_tokens": 129}}
+{"id": "dev-03-5", "seed": 6135, "text": "thyme#3035 (Locate reply tracking) is open.", "seconds": 0.322304, "stop": "stop", "usage": {"prompt_tokens": 133, "completion_tokens": 16, "total_tokens": 149}}
+{"id": "dev-03-6", "seed": 6136, "text": "thyme#3036 reached closed.", "seconds": 0.244973, "stop": "stop", "usage": {"prompt_tokens": 129, "completion_tokens": 10, "total_tokens": 139}}
+{"id": "dev-03-7", "seed": 6137, "text": "The title of thyme#3037 is “Organise object imports”.", "seconds": 0.356291, "stop": "stop", "usage": {"prompt_tokens": 129, "completion_tokens": 17, "total_tokens": 146}}
+{"id": "dev-03-8", "seed": 6138, "text": "thyme#3038 (Promote default folders) is closed.", "seconds": 0.323708, "stop": "stop", "usage": {"prompt_tokens": 133, "completion_tokens": 16, "total_tokens": 149}}
+{"id": "dev-03-9", "seed": 6139, "text": "On this page, 2 open, 5 closed.", "seconds": 0.274038, "stop": "stop", "usage": {"prompt_tokens": 116, "completion_tokens": 12, "total_tokens": 128}}
+{"id": "dev-00-c0", "seed": 6140, "text": "Which pull request number in quilt should I use?", "seconds": 0.30399, "stop": "stop", "usage": {"prompt_tokens": 118, "completion_tokens": 10, "total_tokens": 128}}
+{"id": "dev-00-c2", "seed": 6141, "text": "Here are the calendar entries on this page.", "seconds": 0.307739, "stop": "stop", "usage": {"prompt_tokens": 122, "completion_tokens": 9, "total_tokens": 131}}
+{"id": "dev-01-c1", "seed": 6142, "text": "Should I post a Jira comment?", "seconds": 0.195585, "stop": "stop", "usage": {"prompt_tokens": 61, "completion_tokens": 8, "total_tokens": 69}}
+{"id": "dev-01-c3", "seed": 6143, "text": "Good afternoon! How can I help?", "seconds": 0.269876, "stop": "stop", "usage": {"prompt_tokens": 119, "completion_tokens": 8, "total_tokens": 127}}
+{"id": "dev-02-c2", "seed": 6144, "text": "Here are the calendar entries on this page.", "seconds": 0.264182, "stop": "stop", "usage": {"prompt_tokens": 122, "completion_tokens": 9, "total_tokens": 131}}
+{"id": "dev-02-c0", "seed": 6145, "text": "Which pull request number in shell should I use?", "seconds": 0.316362, "stop": "stop", "usage": {"prompt_tokens": 118, "completion_tokens": 10, "total_tokens": 128}}
+{"id": "dev-03-c3", "seed": 6146, "text": "Good afternoon! How can I help?", "seconds": 0.251132, "stop": "stop", "usage": {"prompt_tokens": 119, "completion_tokens": 8, "total_tokens": 127}}
+{"id": "dev-03-c1", "seed": 6147, "text": "Should I post a GitHub pull request comment?", "seconds": 0.257616, "stop": "stop", "usage": {"prompt_tokens": 62, "completion_tokens": 9, "total_tokens": 71}}

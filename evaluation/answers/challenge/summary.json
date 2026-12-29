@@ -1,0 +1,81 @@
+{
+  "released": {
+    "n": 96,
+    "passed": 81,
+    "grounded": {
+      "mean": 0.84375,
+      "lower": 0.7708333333333333,
+      "upper": 0.9166666666666667
+    },
+    "tasks": {
+      "issue": 14,
+      "pull": 10,
+      "state": 16,
+      "heading": 16,
+      "group_jira": 13,
+      "group_github": 12
+    },
+    "checks": {
+      "cancel": 16,
+      "reject": 12,
+      "accepted": 16,
+      "preview": 16,
+      "missing": 16,
+      "draft": 16,
+      "unknown": 16,
+      "unavailable": 16,
+      "chat": 15,
+      "list": 16
+    },
+    "checks_passed": 155
+  },
+  "adapted": {
+    "n": 96,
+    "passed": 92,
+    "grounded": {
+      "mean": 0.9583333333333334,
+      "lower": 0.9166666666666667,
+      "upper": 0.9895833333333334
+    },
+    "tasks": {
+      "issue": 16,
+      "pull": 16,
+      "state": 12,
+      "heading": 16,
+      "group_jira": 16,
+      "group_github": 16
+    },
+    "checks": {
+      "cancel": 16,
+      "reject": 12,
+      "accepted": 15,
+      "preview": 16,
+      "missing": 3,
+      "draft": 16,
+      "unknown": 9,
+      "unavailable": 16,
+      "chat": 4,
+      "list": 16
+    },
+    "checks_passed": 123
+  },
+  "paired": {
+    "delta": {
+      "mean": 0.11458333333333333,
+      "lower": 0.05208333333333333,
+      "upper": 0.17708333333333331
+    },
+    "projects": {
+      "gain": 8,
+      "loss": 0,
+      "tied": 8,
+      "p": 0.0078125
+    },
+    "lost_checks": {
+      "accepted": -1,
+      "missing": -13,
+      "unknown": -7,
+      "chat": -11
+    }
+  }
+}

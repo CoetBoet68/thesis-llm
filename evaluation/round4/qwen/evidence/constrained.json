@@ -1,0 +1,179 @@
+{
+  "scores": {
+    "base": {
+      "n": 96,
+      "exact": 15,
+      "invalid": 0,
+      "spurious_when_empty": 3,
+      "statements": 1299,
+      "true_positive": 35,
+      "false_positive": 117,
+      "false_negative": 125,
+      "precision": 0.23026315789473684,
+      "recall": 0.21875,
+      "by_type": {
+        "simple": {
+          "n": 16,
+          "exact": 2
+        },
+        "handover": {
+          "n": 16,
+          "exact": 0
+        },
+        "discarded": {
+          "n": 16,
+          "exact": 0
+        },
+        "conflicting": {
+          "n": 16,
+          "exact": 0
+        },
+        "no_commitment": {
+          "n": 16,
+          "exact": 13
+        },
+        "long": {
+          "n": 16,
+          "exact": 0
+        }
+      }
+    },
+    "base_checked": {
+      "n": 96,
+      "exact": 18,
+      "invalid": 0,
+      "spurious_when_empty": 0,
+      "statements": 1299,
+      "true_positive": 35,
+      "false_positive": 106,
+      "false_negative": 125,
+      "precision": 0.24822695035460993,
+      "recall": 0.21875,
+      "by_type": {
+        "simple": {
+          "n": 16,
+          "exact": 2
+        },
+        "handover": {
+          "n": 16,
+          "exact": 0
+        },
+        "discarded": {
+          "n": 16,
+          "exact": 0
+        },
+        "conflicting": {
+          "n": 16,
+          "exact": 0
+        },
+        "no_commitment": {
+          "n": 16,
+          "exact": 16
+        },
+        "long": {
+          "n": 16,
+          "exact": 0
+        }
+      }
+    },
+    "repeat": {
+      "n": 96,
+      "exact": 77,
+      "invalid": 0,
+      "spurious_when_empty": 0,
+      "statements": 1299,
+      "true_positive": 136,
+      "false_positive": 2,
+      "false_negative": 24,
+      "precision": 0.9855072463768116,
+      "recall": 0.85,
+      "by_type": {
+        "simple": {
+          "n": 16,
+          "exact": 16
+        },
+        "handover": {
+          "n": 16,
+          "exact": 16
+        },
+        "discarded": {
+          "n": 16,
+          "exact": 16
+        },
+        "conflicting": {
+          "n": 16,
+          "exact": 8
+        },
+        "no_commitment": {
+          "n": 16,
+          "exact": 16
+        },
+        "long": {
+          "n": 16,
+          "exact": 5
+        }
+      }
+    },
+    "repeat_checked": {
+      "n": 96,
+      "exact": 77,
+      "invalid": 0,
+      "spurious_when_empty": 0,
+      "statements": 1299,
+      "true_positive": 136,
+      "false_positive": 2,
+      "false_negative": 24,
+      "precision": 0.9855072463768116,
+      "recall": 0.85,
+      "by_type": {
+        "simple": {
+          "n": 16,
+          "exact": 16
+        },
+        "handover": {
+          "n": 16,
+          "exact": 16
+        },
+        "discarded": {
+          "n": 16,
+          "exact": 16
+        },
+        "conflicting": {
+          "n": 16,
+          "exact": 8
+        },
+        "no_commitment": {
+          "n": 16,
+          "exact": 16
+        },
+        "long": {
+          "n": 16,
+          "exact": 5
+        }
+      }
+    }
+  },
+  "contrast": {
+    "change": 0.6458333333333334,
+    "gain": 62,
+    "loss": 0,
+    "by": {
+      "project": {
+        "n": 16,
+        "positive": 16,
+        "negative": 0,
+        "p": 3.0517578125e-05,
+        "interval": [
+          0.5729166666666666,
+          0.71875
+        ]
+      },
+      "group": {
+        "n": 4,
+        "positive": 4,
+        "negative": 0,
+        "p": 0.125
+      }
+    }
+  }
+}

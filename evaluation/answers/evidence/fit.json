@@ -1,0 +1,26 @@
+{
+  "start": "2026-12-29T10:26:29.536230+00:00",
+  "device": "mps",
+  "seed": 6127,
+  "torch": "2.10.0",
+  "transformers": "4.57.6",
+  "peft": "0.22.0",
+  "freeze": "b2372591868f03b1f399a25d1383bf27fd6a58dbfc5e4478c2d24872cd170641",
+  "checkpoints": [
+    {
+      "step": 56,
+      "complete": 15,
+      "correct_tokens": 638,
+      "total_tokens": 698
+    },
+    {
+      "step": 112,
+      "complete": 16,
+      "correct_tokens": 646,
+      "total_tokens": 698
+    }
+  ],
+  "selected": 112,
+  "end": "2026-12-29T10:27:54.682284+00:00",
+  "sha256": "c603734448e466f707f4010da84976af33c01360e20b354e06f6d55707a6f62c"
+}

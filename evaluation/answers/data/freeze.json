@@ -1,0 +1,17 @@
+{
+  "frozen": "2026-12-29T10:25:37.653658+00:00",
+  "files": {
+    "train.jsonl": "206976e9773e94a392895c2bb6390d8b0cdb1fe0f79a56da57865ba4c198e643",
+    "train_controls.jsonl": "f5fdcdfefde3a3371c80f1e44e67e87146c6aec1a0c6581d285ac1dfe5c916dc",
+    "dev.jsonl": "9d65d8e57c412aceb7b4c1cf687e5aaa9b5c4cd3bbb221570f816ba3ac7bb8be",
+    "dev_controls.jsonl": "3ca6c62bed1f68b1831f96ffcc26f28f942f134e3b031ec816b6912426b0f5bf",
+    "test.jsonl": "df015468cacb87cbeeb924b905784d468c7bca7d6bb243a7d5bb31283a46554b",
+    "test_controls.jsonl": "c6d85228578d12449263aabe937c01b951d9eb05a7dd5836420cd0552bfa190a"
+  },
+  "sizes": {
+    "train": 224,
+    "dev": 48,
+    "test": 360
+  },
+  "prompt_sha256": "8f356acca329a28e9b59a0618939320931fa34f1f6a5ae7f6249ab38ba2efabc"
+}
